@@ -1,0 +1,11 @@
+{
+  "README.md": "df7bde76a0e7cd4819dc5268c0a1b0043c26f0b1d6e66eb11b05a2e175f8415b",
+  "geometry.py": "664fcce1d661444ac05624b09f718a07fc67dc992b3cfb04b3be4b10e99bb4aa",
+  "protocol_source.md": "4dbcb03ae10d4733a6ddc04cf49dd188a6781b6d1e7e83223e1907a9fc0c6ade",
+  "reference/wedge_discovery_summary.csv": "3b521192d94fd15fada975041b657bda97b87a1171c3b605abb7853c33fb0d61",
+  "reference/wedge_heldout_summary.csv": "264bd70406e3eef5b787df8cc5cfe1aa0e2c68fba566c71b3c276cafb087c0d6",
+  "requirements.txt": "2053165fb2dc4f1e6884b3e6fbbcb727a338a1afc6511546430e55db34f69304",
+  "vendor/visual/quadrants/decode.py": "860c2a86b49d87256f471e3ec9685b582d0d9c32ef9194d531f5595548942f7e",
+  "vendor/visual/replication15/inference15.py": "4aa71c116aef07a5709b94d73031ab2b60de839c03f54fc330b1a784b1951c4d",
+  "vendor/visual/retinotopy/analyze.py": "5ab5520d0d7c2463994d9fcbfccf566830cb3da0818f00d02d2d40bc05e6007f"
+}

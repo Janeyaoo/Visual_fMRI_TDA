@@ -1,0 +1,17 @@
+model,method,target,hits,frames,MAE_deg
+H1_coordinate,raw,retmapclw,297,400,28.77399623431389
+H1_coordinate,mean,retmapclw,297,400,28.102273492677377
+H1_coordinate,accuracy_grid,retmapclw,303,400,29.199959837103997
+H1_coordinate,phase_harmonic,retmapclw,306,400,25.296259226132726
+H1_coordinate,raw,retmapccw,295,400,29.775226058283707
+H1_coordinate,mean,retmapccw,302,400,29.467761775789942
+H1_coordinate,accuracy_grid,retmapccw,314,400,29.52622475528321
+H1_coordinate,phase_harmonic,retmapccw,329,400,24.401952779750783
+ROI_template,raw,retmapclw,313,400,24.013453780750538
+ROI_template,mean,retmapclw,311,400,24.708302189992754
+ROI_template,accuracy_grid,retmapclw,316,400,25.741566871580414
+ROI_template,phase_harmonic,retmapclw,315,400,24.00513985131305
+ROI_template,raw,retmapccw,321,400,22.789216629559874
+ROI_template,mean,retmapccw,326,400,23.59081702755022
+ROI_template,accuracy_grid,retmapccw,332,400,24.28615884962655
+ROI_template,phase_harmonic,retmapccw,329,400,22.86759153503028

@@ -1,0 +1,66 @@
+{
+  "prior_release_sha256": "024dd5fd2ec0725c8e98868a82f49a4edd87971d5f6d5060ca8f4bd72a38e8ca",
+  "model_record_sha256": "256cc4f5e03affc0a784dfbd4ffd1c3aba549061e6651d7d0b7d9b57841fc4da",
+  "inputs": {
+    "02": {
+      "retmapcon": "cc7bfe3990d513c9bb5f5dc1923cdb6a4ea639475df6769dd2f3f36d5fe1838f",
+      "retmapexp": "b1768544c6c4ff3011dac73632a6696c21518c22c3ebab3fd665ebf895924268",
+      "retmapclw": "4343e8b0f9fbdca1ee6a8d7a7fbd7dc9262d3d29fadc66c4ddb6b68f97d3c022",
+      "retmapccw": "003549e7e15fd1fd35d1430050b2dfde731c49527fb287f0bffd20bc933af5af"
+    },
+    "04": {
+      "retmapcon": "ac6c4c1444e51662e5d61c200781fb1e6f48813849779ad0e43fda2f71735f09",
+      "retmapexp": "96f518931aa97dc19cc119d6c6380f31f1418b100997cdb9613985cf201cfedd",
+      "retmapclw": "a8a1847752dde3e296abecde0a2fa00dbd531e7ad65228c214149f57d71c0033",
+      "retmapccw": "a1a575fa3a89deb5ea751ca28f6096c14d4c6e36c29de532282ceafa4af8edbc"
+    },
+    "05": {
+      "retmapcon": "9047594fa231fcf07518d6efba6f179c1571d3e26ac1efdbbd807c696dd43d94",
+      "retmapexp": "f1d243f1e16382802fe5d7a53293ffcb2fb54dfe49a2396affc245b5ea89d6c6",
+      "retmapclw": "a15c215984d5b642516c930c62f25cb8612b9a7e556e21a218211c593736c264",
+      "retmapccw": "f34d0a63fd5d09cbbb4f2dc04407f308ebfcf55a3ffeffe420a8f326f03a11df"
+    },
+    "06": {
+      "retmapcon": "6538386f883e69790d544e877c4e0f1da0a5753fb753bdbc786d2f549c3fd0d9",
+      "retmapexp": "c906e45d62b007411b34d70bdf05d2271cd9ce919066d3ac8cff3ed35e5064c6",
+      "retmapclw": "f9685353ce2ba1170992f97a9bf8c6c261d4d92411c247d05e992ebf3aac63c1",
+      "retmapccw": "a03f3d41d293a8853bdead036b796c81f57c8758698f4b98cb8021853748172b"
+    },
+    "09": {
+      "retmapcon": "e9f689f13578c842a813f281c68ba0edd0d2345e22504be18d084f023e695124",
+      "retmapexp": "bb6fab1073e73696b965b59c6f31b226566c688e74794716ac5dcf90f8ca83ca",
+      "retmapclw": "5d7e5b09faf193ffdb87de94f321342bcf4a43b713c9ba1aeca48e5e54a0abad",
+      "retmapccw": "b117557e7232bf103e39801395020be55e2a89bbc225beb86791c42e0923a09f"
+    },
+    "10": {
+      "retmapcon": "d3654870b035fbff343d2187672e8e4b85693a5093c4f6292814769bd6d8350e",
+      "retmapexp": "48a6cb980e01061fba7d101614a3b081ea6cf6fff7781d443acaac1b98916160",
+      "retmapclw": "969bcd0272fee2d1088f939067c9e26d73e0acba4a99a7398a3be4c9650d7962",
+      "retmapccw": "382d29239995622fb4a2c3d4622e65fbd38a507f02f1c3f9af00c1356e8b000e"
+    },
+    "16": {
+      "retmapcon": "b977f66786ccdad130df22eef60f879f4ac56f851592baaff6cc7a03a6a0e20c",
+      "retmapexp": "e2540e3b0960c1dac528a1844f1d03b168a74381c9e398f23910f1a37b80d3ee",
+      "retmapclw": "525bd3b155cebd898a5166b6dfd548278bb52fb4900019a0345fde6eec2499ef",
+      "retmapccw": "444b74b06d7381cf7f7ebb3bd27485bf6fb81590ce4d692f945f26749a3d6fc4"
+    },
+    "17": {
+      "retmapcon": "21c25eecc8961ed7d96917cc824d02508b000089ac9c7d4c08fbcdd786b53779",
+      "retmapexp": "0cdb747f0bb404c9cb0a37e06539dd6555ddab4794a1c5d773ef7cf266b9ec7e",
+      "retmapclw": "4d99cc1f3abc73832b92ab7d47acc4dfb7d721a106e7503370e8dbe2168bd60c",
+      "retmapccw": "cd2bc81994c8dab8811d3b525b50859b7ea0a2a04576e4543af31b31c92879fc"
+    },
+    "18": {
+      "retmapcon": "9f94a37531028948155e8c48745caf334599e711543660868054671122fbfa2f",
+      "retmapexp": "2cda0778a6974cf73ae75f8717019141037c2f922fd53b27a3e49c680c931515",
+      "retmapclw": "6f6b0603389f5a558bcb46338204e6b2555dd6846ef00aaed9a0eeb403e80352",
+      "retmapccw": "59f461650eac38d215620e1d6db39c34044c86315b445c49549b9343c805a37a"
+    },
+    "20": {
+      "retmapcon": "864b90b40cb114c643e7885dca1bbd6eef47ef91d2ed61ff299dd417a49fe767",
+      "retmapexp": "017ad799bb4d8f899c763850d3730bd363a5790226ec69d2cb15d8a9b83b0a24",
+      "retmapclw": "3772a40e4f4b3df8cb8e049ff198081870e0d934c80df4e559941fe66cacfd4c",
+      "retmapccw": "82cf0dd73368c06aa3e06a4d87e5d55d94335daf50071ef5b6f99c5c8585e9c2"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "weight_h1": 0.6,
+  "weight_plain": 0.8,
+  "score_order": [
+    "most correct quadrants",
+    "lowest circular MAE",
+    "lowest branch weight"
+  ],
+  "weights": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "discovery_uncompressed_sha256": "b9aa778ebdd742291cf8d0355f609c2cfc3abbf7ef071e0428760cd7ad0fc6e9",
+  "protocol_sha256": "d5d136737ead3c097ddea1316f8a0e3821051348d5067fcc293c95e1d0445d26",
+  "implementation_sha256": "91d898f4991459c233a8fb0e2a04bbd589ba43b2835a6277f69395868dd26a1f",
+  "subjects": [
+    "01",
+    "03",
+    "14",
+    "15",
+    "19"
+  ],
+  "frames": 800
+}

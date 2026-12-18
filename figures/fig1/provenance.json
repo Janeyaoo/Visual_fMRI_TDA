@@ -1,0 +1,30 @@
+{
+  "source_sha256": {
+    "archive/independent_anatomical_references/01_t1brain_in_native.nii.gz": "d3a8c2c6f8d3aacef73340be5c057dbd086fb45ad88163af8e3012ebf4a24868",
+    "archive/spatial/sub-01/parcels.nii.gz": "188f100e29df91cb0156e5efb2ef25d2cbde60f4228bd7ddc2264e6ca1af5802",
+    "archive/regional/sub-01/retmapclw.npz": "9af99004020d4f9ea7734f9f06019621bec43ff1a85c3b50eaf5f865ee942172",
+    "results/replication10/retmapclw_group_distances.csv": "d2cc44ec95eb794018b54eab374261a81e1b89861c59b4e0d66ac618f3cc2e4f",
+    "results/replication10/retmapccw_group_distances.csv": "e6bb6b51c665627df22cd15ddc8b4fe8ade53196ae57dcc7634ea86d06e1037d",
+    "results/replication10/summary.csv": "264bd70406e3eef5b787df8cc5cfe1aa0e2c68fba566c71b3c276cafb087c0d6",
+    "results/source_models/retmapclw.npz": "bd4d8fca1d51c80120ba315bff7aedbcf62208583fada553dc8e2254d5b4f43f",
+    "archive/regional/sub-02/retmapccw.npz": "003549e7e15fd1fd35d1430050b2dfde731c49527fb287f0bffd20bc933af5af",
+    "results/quadrants5to10/predictions.csv.gz": "fb27edf5dfe720fd715ad3a8dc7af96d89eac01db90572d43426bb2a4bd7ba7c"
+  },
+  "axial_index_RAS": 8,
+  "orientation": "Anatomical left on image left. Native functional space, canonical axial plane.",
+  "discovery_example": "sub-01 clockwise",
+  "test_example": "sub-02 counterclockwise, first retained frame",
+  "highlighted_atlas_ids": [
+    12,
+    516
+  ],
+  "template_index_zero_based": [
+    15,
+    14,
+    0
+  ],
+  "estimated_degrees": [
+    25.86985091227532,
+    11.343198832073892
+  ]
+}

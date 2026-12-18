@@ -1,0 +1,48 @@
+{
+  "logistic_c": 1.0,
+  "ridge_penalty": 3.0,
+  "training_subjects": [
+    "01",
+    "03",
+    "14",
+    "15",
+    "19"
+  ],
+  "test_subjects": [
+    "02",
+    "04",
+    "05",
+    "06",
+    "09",
+    "10",
+    "16",
+    "17",
+    "18",
+    "20"
+  ],
+  "external_subjects": [
+    "01",
+    "02",
+    "03",
+    "05"
+  ],
+  "logistic_grid": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "source_directions": [
+    "retmapclw",
+    "retmapccw"
+  ],
+  "protocol_sha256": "ba29b03c3d2b70f94113ea8e125b1e9a4901eb38b3c1bd7d2f412669560c099d",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.5.2",
+    "ripser": "0.6.14",
+    "nibabel": "5.3.3",
+    "h5py": "3.16.0"
+  }
+}

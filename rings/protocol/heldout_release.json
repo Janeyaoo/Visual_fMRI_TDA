@@ -1,0 +1,12 @@
+{
+  "timestamp_utc": "2026-12-04T08:27:41.688584+00:00",
+  "decision": "Discovery input, stimulus direction, model hashes and wedge controls checked. Use the frozen specification on ten people without retuning or replacing subjects.",
+  "files": {
+    "geometry/frozen_sha256.json": "70f3273fa33d2650ad642cae36042fdc4ff355278f75a4ed3a21a47a6dd802f5",
+    "decoding/results/frozen/record.json": "256cc4f5e03affc0a784dfbd4ffd1c3aba549061e6651d7d0b7d9b57841fc4da",
+    "decoding/results/frozen/retmapexp.npz": "2be17fb938dc0f6b349120993213613f67a0f0e5f613e3c9ae3af49414ec104a",
+    "decoding/results/frozen/retmapcon.npz": "40da8519f02df13e193b707e5a8c969af207eb2c83dfd24a027e41997a44084c",
+    "qa/check_discovery/verified.json": "bc407e3214d314f4edee9e895110dff37ceed7af3859363e83cbed1093523952",
+    "geometry/results/discovery/complete.json": "2ec98a310c4fd74569df7c8ed9c250f44ab3dd5d304c0e4195e6e6af3be62114"
+  }
+}

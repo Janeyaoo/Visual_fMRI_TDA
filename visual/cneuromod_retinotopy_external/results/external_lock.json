@@ -1,0 +1,30 @@
+{
+  "time": "2026-12-02T11:58:53.100298+08:00",
+  "studyforrest_lock": "b3e48e48f883eb70c8008768d6c73272cf3b39aac71c03ee7b26e5994c4a84ee",
+  "code": {
+    "external.py": "1d63475501aa9ccc8d89d4a0b5ed6daa606be682769528bc3fd85953828587c0",
+    "protocol.md": "e5cbbd9e2e75acac34a3e28435e75e45fb68609ec4cd61f7aa8e5f039a195574",
+    "qc_input.py": "5cad8a81b72ba7787d589561f1460938304da9364b9f249062b9465bc14f3b77",
+    "clock.py": "f5a8c7797a842a069d354755d247e8ecf2c32fd7b66ec77648ee838c2e27926b"
+  },
+  "clock": "0bcdc3ddd015a249e7540de332f215a6de1815e72f26530af8b53dff78977941",
+  "order": "f0fe4a0db6bac7dce520ef0ff7550ae3960a651b499f2b464f8d761da3a533e2",
+  "inputs": {
+    "inputs/sub-01_task-retinotopy_space-MNI152NLin2009cAsym_atlas-Schaefer18_desc-1000Parcels7Networks_timeseries.h5": "e286db1222f0e835c843789f644e10fb0d53e1d08336456e62b13d9af44e72ba",
+    "inputs/sub-01_task-retinotopy_space-MNI152NLin2009cAsym_atlas-Schaefer18_desc-1000Parcels7Networks_dseg.nii.gz": "d3f590bad5c52057af90d462043faf19b637e38cf0cac39499f20112463d906b",
+    "inputs/sub-02_task-retinotopy_space-MNI152NLin2009cAsym_atlas-Schaefer18_desc-1000Parcels7Networks_timeseries.h5": "7e3837fd15fd575b362ffffee13e25d8db4236dbc1e04cdcbb572ff8bc52dfa7",
+    "inputs/sub-02_task-retinotopy_space-MNI152NLin2009cAsym_atlas-Schaefer18_desc-1000Parcels7Networks_dseg.nii.gz": "677045fbc211ad9fddb2a4bcbc269cdb5fb3c20bafa7ba237b1ef268e6174de4",
+    "inputs/sub-03_task-retinotopy_space-MNI152NLin2009cAsym_atlas-Schaefer18_desc-1000Parcels7Networks_timeseries.h5": "b53903316fa7956c56879c5ce12ff383786390c22c5030be91be7a36a2a9566d",
+    "inputs/sub-03_task-retinotopy_space-MNI152NLin2009cAsym_atlas-Schaefer18_desc-1000Parcels7Networks_dseg.nii.gz": "7118e7b4e4f82e6f74b4a0fca8d6461663a503adeb01c8d3f09ac2affab96ad4",
+    "inputs/sub-05_task-retinotopy_space-MNI152NLin2009cAsym_atlas-Schaefer18_desc-1000Parcels7Networks_timeseries.h5": "63bfad6488070dc7ab7e1a8bb136b58fa53038acd1cecbce53475940c4e0ed37",
+    "inputs/sub-05_task-retinotopy_space-MNI152NLin2009cAsym_atlas-Schaefer18_desc-1000Parcels7Networks_dseg.nii.gz": "5690fa7d2ff7aaf938471a704660e5d886f2d967e04d03d2ac28a6e9855e3c05"
+  },
+  "runs": 22,
+  "people": [
+    "01",
+    "02",
+    "03",
+    "05"
+  ],
+  "eligible_frames": 3696
+}

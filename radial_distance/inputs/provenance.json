@@ -1,0 +1,31 @@
+{
+  "archive": "rings",
+  "sha256": {
+    "complete.json": "12c7964a4122e8269be5776f586a476bb8a8215496771efc5560c87d2de26e97",
+    "shifts.npz": "df3b85696eda7aee2be6f8d21d5a59d297b85d5ce5f03841bac360b9da5ef707",
+    "scan_qc.csv": "f13b02354cfcd6728b32e0a2a338e65a375b5c4140f099a374b4ec9d0fac79c3",
+    "observed_pair_distances.csv.gz": "2e9d239f524ad2a8e792b0e8478f1341cd898b5896562ad8c80ead6500318dbc",
+    "data/regional/sub-02/retmapexp.npz": "b1768544c6c4ff3011dac73632a6696c21518c22c3ebab3fd665ebf895924268",
+    "data/regional/sub-02/retmapcon.npz": "cc7bfe3990d513c9bb5f5dc1923cdb6a4ea639475df6769dd2f3f36d5fe1838f",
+    "data/regional/sub-04/retmapexp.npz": "96f518931aa97dc19cc119d6c6380f31f1418b100997cdb9613985cf201cfedd",
+    "data/regional/sub-04/retmapcon.npz": "ac6c4c1444e51662e5d61c200781fb1e6f48813849779ad0e43fda2f71735f09",
+    "data/regional/sub-05/retmapexp.npz": "f1d243f1e16382802fe5d7a53293ffcb2fb54dfe49a2396affc245b5ea89d6c6",
+    "data/regional/sub-05/retmapcon.npz": "9047594fa231fcf07518d6efba6f179c1571d3e26ac1efdbbd807c696dd43d94",
+    "data/regional/sub-06/retmapexp.npz": "c906e45d62b007411b34d70bdf05d2271cd9ce919066d3ac8cff3ed35e5064c6",
+    "data/regional/sub-06/retmapcon.npz": "6538386f883e69790d544e877c4e0f1da0a5753fb753bdbc786d2f549c3fd0d9",
+    "data/regional/sub-09/retmapexp.npz": "bb6fab1073e73696b965b59c6f31b226566c688e74794716ac5dcf90f8ca83ca",
+    "data/regional/sub-09/retmapcon.npz": "e9f689f13578c842a813f281c68ba0edd0d2345e22504be18d084f023e695124",
+    "data/regional/sub-10/retmapexp.npz": "48a6cb980e01061fba7d101614a3b081ea6cf6fff7781d443acaac1b98916160",
+    "data/regional/sub-10/retmapcon.npz": "d3654870b035fbff343d2187672e8e4b85693a5093c4f6292814769bd6d8350e",
+    "data/regional/sub-16/retmapexp.npz": "e2540e3b0960c1dac528a1844f1d03b168a74381c9e398f23910f1a37b80d3ee",
+    "data/regional/sub-16/retmapcon.npz": "b977f66786ccdad130df22eef60f879f4ac56f851592baaff6cc7a03a6a0e20c",
+    "data/regional/sub-17/retmapexp.npz": "0cdb747f0bb404c9cb0a37e06539dd6555ddab4794a1c5d773ef7cf266b9ec7e",
+    "data/regional/sub-17/retmapcon.npz": "21c25eecc8961ed7d96917cc824d02508b000089ac9c7d4c08fbcdd786b53779",
+    "data/regional/sub-18/retmapexp.npz": "2cda0778a6974cf73ae75f8717019141037c2f922fd53b27a3e49c680c931515",
+    "data/regional/sub-18/retmapcon.npz": "9f94a37531028948155e8c48745caf334599e711543660868054671122fbfa2f",
+    "data/regional/sub-20/retmapexp.npz": "017ad799bb4d8f899c763850d3730bd363a5790226ec69d2cb15d8a9b83b0a24",
+    "data/regional/sub-20/retmapcon.npz": "864b90b40cb114c643e7885dca1bbd6eef47ef91d2ed61ff299dd417a49fe767",
+    "sampled_positions.csv": "8343833434a60402b8aac808eccc23ff38c4b83f376dfab1622f9b9f9851a7cc",
+    "firstframe.csv": "9ed0bf9a9520a8e4037339a9020e11da7ccee9a27a0f02d1acf491b1291ac286"
+  }
+}

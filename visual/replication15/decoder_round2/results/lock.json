@@ -1,0 +1,562 @@
+{
+  "time": "2026-12-02T11:51:54.785215+08:00",
+  "train": [
+    "01",
+    "03",
+    "14",
+    "15",
+    "19"
+  ],
+  "configs": [
+    [
+      "curve",
+      {
+        "harmonics": 2,
+        "noise_shrinkage": 0.5
+      }
+    ],
+    [
+      "curve",
+      {
+        "harmonics": 3,
+        "noise_shrinkage": 0.5
+      }
+    ],
+    [
+      "landmarks",
+      {
+        "noise_shrinkage": 0.15,
+        "harmonics": 2,
+        "h1_fraction": 0.5
+      }
+    ],
+    [
+      "landmarks",
+      {
+        "noise_shrinkage": 0.15,
+        "harmonics": 2,
+        "h1_fraction": 1.0
+      }
+    ],
+    [
+      "landmarks",
+      {
+        "noise_shrinkage": 0.15,
+        "harmonics": 3,
+        "h1_fraction": 0.5
+      }
+    ],
+    [
+      "landmarks",
+      {
+        "noise_shrinkage": 0.15,
+        "harmonics": 3,
+        "h1_fraction": 1.0
+      }
+    ],
+    [
+      "landmarks",
+      {
+        "noise_shrinkage": 0.5,
+        "harmonics": 2,
+        "h1_fraction": 0.5
+      }
+    ],
+    [
+      "landmarks",
+      {
+        "noise_shrinkage": 0.5,
+        "harmonics": 2,
+        "h1_fraction": 1.0
+      }
+    ],
+    [
+      "landmarks",
+      {
+        "noise_shrinkage": 0.5,
+        "harmonics": 3,
+        "h1_fraction": 0.5
+      }
+    ],
+    [
+      "landmarks",
+      {
+        "noise_shrinkage": 0.5,
+        "harmonics": 3,
+        "h1_fraction": 1.0
+      }
+    ],
+    [
+      "multiring",
+      {
+        "harmonics": 2,
+        "noise_shrinkage": 0.15,
+        "individual_weight": 0.25
+      }
+    ],
+    [
+      "multiring",
+      {
+        "harmonics": 2,
+        "noise_shrinkage": 0.15,
+        "individual_weight": 0.75
+      }
+    ],
+    [
+      "multiring",
+      {
+        "harmonics": 2,
+        "noise_shrinkage": 0.5,
+        "individual_weight": 0.25
+      }
+    ],
+    [
+      "multiring",
+      {
+        "harmonics": 2,
+        "noise_shrinkage": 0.5,
+        "individual_weight": 0.75
+      }
+    ],
+    [
+      "multiring",
+      {
+        "harmonics": 3,
+        "noise_shrinkage": 0.15,
+        "individual_weight": 0.25
+      }
+    ],
+    [
+      "multiring",
+      {
+        "harmonics": 3,
+        "noise_shrinkage": 0.15,
+        "individual_weight": 0.75
+      }
+    ],
+    [
+      "multiring",
+      {
+        "harmonics": 3,
+        "noise_shrinkage": 0.5,
+        "individual_weight": 0.25
+      }
+    ],
+    [
+      "multiring",
+      {
+        "harmonics": 3,
+        "noise_shrinkage": 0.5,
+        "individual_weight": 0.75
+      }
+    ],
+    [
+      "topoweight",
+      {
+        "harmonics": 2,
+        "noise_shrinkage": 0.2,
+        "weight_power": 0.5
+      }
+    ],
+    [
+      "topoweight",
+      {
+        "harmonics": 2,
+        "noise_shrinkage": 0.2,
+        "weight_power": 1.0
+      }
+    ],
+    [
+      "topoweight",
+      {
+        "harmonics": 2,
+        "noise_shrinkage": 0.5,
+        "weight_power": 0.5
+      }
+    ],
+    [
+      "topoweight",
+      {
+        "harmonics": 2,
+        "noise_shrinkage": 0.5,
+        "weight_power": 1.0
+      }
+    ],
+    [
+      "topoweight",
+      {
+        "harmonics": 3,
+        "noise_shrinkage": 0.2,
+        "weight_power": 0.5
+      }
+    ],
+    [
+      "topoweight",
+      {
+        "harmonics": 3,
+        "noise_shrinkage": 0.2,
+        "weight_power": 1.0
+      }
+    ],
+    [
+      "topoweight",
+      {
+        "harmonics": 3,
+        "noise_shrinkage": 0.5,
+        "weight_power": 0.5
+      }
+    ],
+    [
+      "topoweight",
+      {
+        "harmonics": 3,
+        "noise_shrinkage": 0.5,
+        "weight_power": 1.0
+      }
+    ]
+  ],
+  "roles": {
+    "tda_selected": {
+      "members": [
+        1,
+        9,
+        17,
+        23
+      ],
+      "offset": 11.25,
+      "tda": true
+    },
+    "ordinary_selected": {
+      "members": [
+        25
+      ],
+      "offset": 11.25,
+      "tda": false
+    },
+    "matched_ablation": {
+      "members": [
+        1,
+        9,
+        17,
+        23
+      ],
+      "offset": 11.25,
+      "tda": false
+    },
+    "original_tda": {
+      "members": [
+        1
+      ],
+      "offset": 0.0,
+      "tda": true
+    },
+    "original_template": {
+      "members": [
+        0
+      ],
+      "offset": 0.0,
+      "tda": false
+    }
+  },
+  "fitted": {
+    "1_1_retmapclw": {
+      "file": "1_1_retmapclw.npz",
+      "sha256": "9458b44591b844ef690da0c6c5bb4a454ad69154833dcfd7e990f94ab59259dc",
+      "h1_active": true
+    },
+    "1_9_retmapclw": {
+      "file": "1_9_retmapclw.npz",
+      "sha256": "fe4ebd0cde2bcb3bdec7607160a7f49d64c7aefae634d523a614f079579bbc02",
+      "h1_active": true
+    },
+    "1_17_retmapclw": {
+      "file": "1_17_retmapclw.npz",
+      "sha256": "b768313f97376d65f9cfcba3abe6f605f8adbdc0b78f5f4b3580db35d1eddb6c",
+      "h1_active": true
+    },
+    "1_23_retmapclw": {
+      "file": "1_23_retmapclw.npz",
+      "sha256": "947973c7c7cdb801bd0537ee45ba12e215959c5b6d8590284b1f4439d80186a2",
+      "h1_active": true
+    },
+    "1_1_retmapccw": {
+      "file": "1_1_retmapccw.npz",
+      "sha256": "322f713c11aaf3ecefcce40e2f4f8b664116d6ff14c27af1747cd36fec2423ac",
+      "h1_active": true
+    },
+    "1_9_retmapccw": {
+      "file": "1_9_retmapccw.npz",
+      "sha256": "8a859b2aa504ee0456a6de23a1d048e586d7cace1e0fc47f6cc023c16b616d03",
+      "h1_active": true
+    },
+    "1_17_retmapccw": {
+      "file": "1_17_retmapccw.npz",
+      "sha256": "a2f55715f63b8b1bfa50f322dee3f06dfe4ad64b56ba7c0d78bea4a94ed9692c",
+      "h1_active": true
+    },
+    "1_23_retmapccw": {
+      "file": "1_23_retmapccw.npz",
+      "sha256": "d94c7a6b6d2b698d6f8067d7544a5e16bfee0e77e2125b407cedfa4e3417d03b",
+      "h1_active": true
+    },
+    "0_25_retmapclw": {
+      "file": "0_25_retmapclw.npz",
+      "sha256": "720bf45301d8f1a7b31bd1ac773cc23219337483c625dd2647976149352ab35b",
+      "h1_active": false
+    },
+    "0_25_retmapccw": {
+      "file": "0_25_retmapccw.npz",
+      "sha256": "c4f531cccf4ab1483afabb37b7f14d228f1938bb670dca5b56e711a7a7fa5ba1",
+      "h1_active": false
+    },
+    "0_1_retmapclw": {
+      "file": "0_1_retmapclw.npz",
+      "sha256": "d3aeb20661498f41bb6e9a3cba4d7537acf739141fe9ec765938d7515ca64129",
+      "h1_active": false
+    },
+    "0_9_retmapclw": {
+      "file": "0_9_retmapclw.npz",
+      "sha256": "b7380563a4e8039c4cd5c5d598f596efa250916ee93d307d6df4aab3e694c903",
+      "h1_active": false
+    },
+    "0_17_retmapclw": {
+      "file": "0_17_retmapclw.npz",
+      "sha256": "cbf80317224647267ae927707e4d0f5d4350b9d9c2f985a4dca37a19903e6a9c",
+      "h1_active": false
+    },
+    "0_23_retmapclw": {
+      "file": "0_23_retmapclw.npz",
+      "sha256": "2d9359163ae49d229278e35e9eb2ddeae96dc88e03742aca8f7396f9f7b8b255",
+      "h1_active": false
+    },
+    "0_1_retmapccw": {
+      "file": "0_1_retmapccw.npz",
+      "sha256": "f2789fa14db7bee0f727bd089ae2311ec7722b40bab479cdbf1b35cbf6666849",
+      "h1_active": false
+    },
+    "0_9_retmapccw": {
+      "file": "0_9_retmapccw.npz",
+      "sha256": "1404de857c1b8c146d40f3e0e2b7cff24de712d9de7a71b7d7f6e34fa45e266b",
+      "h1_active": false
+    },
+    "0_17_retmapccw": {
+      "file": "0_17_retmapccw.npz",
+      "sha256": "2427b01030fe3411564a2635d23bd98825d5eec16e079684ebdb2a5983c3ff41",
+      "h1_active": false
+    },
+    "0_23_retmapccw": {
+      "file": "0_23_retmapccw.npz",
+      "sha256": "6d91ae504823cee0935936723a336d2f534b9afd310fe050a4e0e7d0a4b0456d",
+      "h1_active": false
+    },
+    "0_0_retmapclw": {
+      "file": "0_0_retmapclw.npz",
+      "sha256": "a1f12d6655e9a82300272b079389ad25e29242362b96f414069be28d5bca25d1",
+      "h1_active": false
+    },
+    "0_0_retmapccw": {
+      "file": "0_0_retmapccw.npz",
+      "sha256": "805e03c0b097ea2b1ad1a4c92f22be42356c37eda3f23228c6317b7794f483c3",
+      "h1_active": false
+    }
+  },
+  "codes": {
+    "protocol.md": "76b1c28c009d62af98d42b01e8df017f5d505aaa9cbab4e0ef44964f57acafcc",
+    "experiment.py": "ac4758ac07ad6ecf5a69d4f084e0a2ac507bc18f57d4a6791860b3844fef0606",
+    "verify.py": "0234c2fdfe6e746918abbf2dc48d1409f3d3b3b5cc214cd71b126a0135ea30b7",
+    "weighted.py": "c9ea99539d8c40c0044816a1e81beac6df9304b6e0aca36e27cf933ea1a5929a",
+    "inference15.py": "4aa71c116aef07a5709b94d73031ab2b60de839c03f54fc330b1a784b1951c4d",
+    "decode.py": "860c2a86b49d87256f471e3ec9685b582d0d9c32ef9194d531f5595548942f7e",
+    "analyze.py": "5ab5520d0d7c2463994d9fcbfccf566830cb3da0818f00d02d2d40bc05e6007f",
+    "audit.py": "e726b98716ffa3880606b2bd48afb15796c12f35b1d5325ba0b9830bc08a16ff",
+    "curve.py": "1d07eb86ce91c457a8674637a7803c27bfcc609d8f3a22a6825b9e7dae976da8",
+    "landmarks.py": "eadb1c5de61c69afb178dcee7e863a50809bce1521477e1b76d664351dc1416f",
+    "multiring.py": "8ff3ec08b8630aaa549750f5db5faca4f6d3fcc88246ad2a50e491d1ed1a1445",
+    "topoweight.py": "f2181df6f374486cb827e959cd6c244cb79176ace8ff4e49ebabb29071b51b4f"
+  },
+  "label_order": [
+    "7Networks_LH_Vis_1",
+    "7Networks_LH_Vis_2",
+    "7Networks_LH_Vis_3",
+    "7Networks_LH_Vis_4",
+    "7Networks_LH_Vis_5",
+    "7Networks_LH_Vis_6",
+    "7Networks_LH_Vis_7",
+    "7Networks_LH_Vis_8",
+    "7Networks_LH_Vis_9",
+    "7Networks_LH_Vis_10",
+    "7Networks_LH_Vis_11",
+    "7Networks_LH_Vis_12",
+    "7Networks_LH_Vis_13",
+    "7Networks_LH_Vis_14",
+    "7Networks_LH_Vis_15",
+    "7Networks_LH_Vis_16",
+    "7Networks_LH_Vis_17",
+    "7Networks_LH_Vis_18",
+    "7Networks_LH_Vis_19",
+    "7Networks_LH_Vis_20",
+    "7Networks_LH_Vis_21",
+    "7Networks_LH_Vis_22",
+    "7Networks_LH_Vis_23",
+    "7Networks_LH_Vis_24",
+    "7Networks_LH_Vis_25",
+    "7Networks_LH_Vis_26",
+    "7Networks_LH_Vis_27",
+    "7Networks_LH_Vis_28",
+    "7Networks_LH_Vis_29",
+    "7Networks_LH_Vis_30",
+    "7Networks_LH_Vis_31",
+    "7Networks_LH_Vis_32",
+    "7Networks_LH_Vis_33",
+    "7Networks_LH_Vis_34",
+    "7Networks_LH_Vis_35",
+    "7Networks_LH_Vis_36",
+    "7Networks_LH_Vis_37",
+    "7Networks_LH_Vis_38",
+    "7Networks_LH_Vis_39",
+    "7Networks_LH_Vis_40",
+    "7Networks_LH_Vis_41",
+    "7Networks_LH_Vis_42",
+    "7Networks_LH_Vis_43",
+    "7Networks_LH_Vis_44",
+    "7Networks_LH_Vis_45",
+    "7Networks_LH_Vis_46",
+    "7Networks_LH_Vis_47",
+    "7Networks_LH_Vis_48",
+    "7Networks_LH_Vis_49",
+    "7Networks_LH_Vis_50",
+    "7Networks_LH_Vis_51",
+    "7Networks_LH_Vis_52",
+    "7Networks_LH_Vis_53",
+    "7Networks_LH_Vis_54",
+    "7Networks_LH_Vis_55",
+    "7Networks_LH_Vis_56",
+    "7Networks_LH_Vis_57",
+    "7Networks_LH_Vis_58",
+    "7Networks_LH_Vis_59",
+    "7Networks_LH_Vis_60",
+    "7Networks_LH_Vis_61",
+    "7Networks_LH_Vis_62",
+    "7Networks_LH_Vis_63",
+    "7Networks_LH_Vis_64",
+    "7Networks_LH_Vis_65",
+    "7Networks_LH_Vis_66",
+    "7Networks_LH_Vis_67",
+    "7Networks_LH_Vis_68",
+    "7Networks_LH_Vis_69",
+    "7Networks_LH_Vis_70",
+    "7Networks_LH_Vis_71",
+    "7Networks_LH_Vis_72",
+    "7Networks_LH_Vis_73",
+    "7Networks_LH_Vis_74",
+    "7Networks_LH_Vis_75",
+    "7Networks_LH_Vis_76",
+    "7Networks_LH_Vis_77",
+    "7Networks_LH_Vis_78",
+    "7Networks_LH_Vis_79",
+    "7Networks_LH_Vis_80",
+    "7Networks_LH_Vis_81",
+    "7Networks_RH_Vis_1",
+    "7Networks_RH_Vis_2",
+    "7Networks_RH_Vis_3",
+    "7Networks_RH_Vis_4",
+    "7Networks_RH_Vis_5",
+    "7Networks_RH_Vis_6",
+    "7Networks_RH_Vis_7",
+    "7Networks_RH_Vis_8",
+    "7Networks_RH_Vis_9",
+    "7Networks_RH_Vis_10",
+    "7Networks_RH_Vis_11",
+    "7Networks_RH_Vis_12",
+    "7Networks_RH_Vis_13",
+    "7Networks_RH_Vis_14",
+    "7Networks_RH_Vis_15",
+    "7Networks_RH_Vis_16",
+    "7Networks_RH_Vis_17",
+    "7Networks_RH_Vis_18",
+    "7Networks_RH_Vis_19",
+    "7Networks_RH_Vis_20",
+    "7Networks_RH_Vis_21",
+    "7Networks_RH_Vis_22",
+    "7Networks_RH_Vis_23",
+    "7Networks_RH_Vis_24",
+    "7Networks_RH_Vis_25",
+    "7Networks_RH_Vis_26",
+    "7Networks_RH_Vis_27",
+    "7Networks_RH_Vis_28",
+    "7Networks_RH_Vis_29",
+    "7Networks_RH_Vis_30",
+    "7Networks_RH_Vis_31",
+    "7Networks_RH_Vis_32",
+    "7Networks_RH_Vis_33",
+    "7Networks_RH_Vis_34",
+    "7Networks_RH_Vis_35",
+    "7Networks_RH_Vis_36",
+    "7Networks_RH_Vis_37",
+    "7Networks_RH_Vis_38",
+    "7Networks_RH_Vis_39",
+    "7Networks_RH_Vis_40",
+    "7Networks_RH_Vis_41",
+    "7Networks_RH_Vis_42",
+    "7Networks_RH_Vis_43",
+    "7Networks_RH_Vis_44",
+    "7Networks_RH_Vis_45",
+    "7Networks_RH_Vis_46",
+    "7Networks_RH_Vis_47",
+    "7Networks_RH_Vis_48",
+    "7Networks_RH_Vis_49",
+    "7Networks_RH_Vis_50",
+    "7Networks_RH_Vis_51",
+    "7Networks_RH_Vis_52",
+    "7Networks_RH_Vis_53",
+    "7Networks_RH_Vis_54",
+    "7Networks_RH_Vis_55",
+    "7Networks_RH_Vis_56",
+    "7Networks_RH_Vis_57",
+    "7Networks_RH_Vis_58",
+    "7Networks_RH_Vis_59",
+    "7Networks_RH_Vis_60",
+    "7Networks_RH_Vis_61",
+    "7Networks_RH_Vis_62",
+    "7Networks_RH_Vis_63",
+    "7Networks_RH_Vis_64",
+    "7Networks_RH_Vis_65",
+    "7Networks_RH_Vis_66",
+    "7Networks_RH_Vis_67",
+    "7Networks_RH_Vis_68",
+    "7Networks_RH_Vis_69",
+    "7Networks_RH_Vis_70",
+    "7Networks_RH_Vis_71",
+    "7Networks_RH_Vis_72",
+    "7Networks_RH_Vis_73",
+    "7Networks_RH_Vis_74",
+    "7Networks_RH_Vis_75",
+    "7Networks_RH_Vis_76",
+    "7Networks_RH_Vis_77",
+    "7Networks_RH_Vis_78",
+    "7Networks_RH_Vis_79",
+    "7Networks_RH_Vis_80",
+    "7Networks_RH_Vis_81"
+  ],
+  "discovery_inputs": {
+    "01_retmapclw": "9af99004020d4f9ea7734f9f06019621bec43ff1a85c3b50eaf5f865ee942172",
+    "01_retmapccw": "3e12164a7c40ed4f958ff10f29c0219b35d782c701e700529dadfd9e19b5aeea",
+    "03_retmapclw": "f1ca1c73b326416152f7b84f60078d8fb1c4e5e9f2ac17b83abc7965418c05b9",
+    "03_retmapccw": "4042096eb8144954676acc9fc2ab24fbb6c68a70a8afd051b6cef441cb2ab363",
+    "14_retmapclw": "83cfa0fd0da185d15486e69e75d2eeeae97c8a1c517a306b3f6df4fc36722f07",
+    "14_retmapccw": "28b0cc2946381cb24ff741bea234832b1e0d333dd84230ecd42b40862a940713",
+    "15_retmapclw": "0b147975afb689c99ada1fafd08edb1a535f7262ea27331217739c95601bae06",
+    "15_retmapccw": "7a48be6a4c19d591373c3fa33143c8f73f68d4dc7df5af262c228d5e37371540",
+    "19_retmapclw": "7dd0925872e95078f317e6e5f35d3118b082ec6ae55c53025bc3f417a2b420e9",
+    "19_retmapccw": "bf1048d7c0cf2a94a35916016ba5eac0c1bc13281774d2a70ace838591c04889"
+  },
+  "development_files": {
+    "discovery_fold_index.csv": "e86dc91dc78831d1d784abc97dfdfb5d074a085811410c818e8badd89cdda702",
+    "discovery_h1_status.csv": "430c183d13f79c52b72112271256bff824ae03ab0b66e21d5dc9e982e43bdfe2",
+    "discovery_nested.csv": "a942e3e3607ec502b3b3453b9c5c0a820154d4b58517be3cf2d3b35a324e1f8e",
+    "discovery_predictions.npz": "b4f501b1f616384fc2af15bcdbce6d82e643c05bf7002f68bc10f7e903a253db",
+    "discovery_source_grid.csv": "b53bc6c229f906662fc2fe98340f9127eb28e190eb6ad3dd5ea35b6a0e782b2d",
+    "discovery_final_grid.csv": "8f3ac10a04fc1bd977b6c5a2e30515784a7c469834bbb97eb09cb6bf6c452d2c"
+  },
+  "python": "3.11.15"
+}

@@ -1,0 +1,42 @@
+{
+  "observed_person_and_group_distance_values_checked": 2640,
+  "max_absolute_archive_distance_error": 0.0,
+  "spearman_reference_checks": 12,
+  "max_absolute_spearman_error": 3.3306690738754696e-16,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261207,
+  "summary": [
+    {
+      "direction": "Expansion",
+      "n_participants": 10,
+      "n_pairs": 120,
+      "n_cycles": 5,
+      "n_permutations": 999,
+      "observed_rho": 0.8559646894344806,
+      "null_median_rho": 0.6350066869899467,
+      "null_95th_percentile": 0.7372928634024725,
+      "observed_minus_null_median": 0.2209580024445339,
+      "null_at_or_above": 0,
+      "p_one_sided": 0.001,
+      "group_rho_bootstrap95_low": 0.8217821538058656,
+      "group_rho_bootstrap95_high": 0.8772906689020482,
+      "p_holm_two_directions": 0.002
+    },
+    {
+      "direction": "Contraction",
+      "n_participants": 10,
+      "n_pairs": 120,
+      "n_cycles": 5,
+      "n_permutations": 999,
+      "observed_rho": 0.7412212071335987,
+      "null_median_rho": 0.6001272068350946,
+      "null_95th_percentile": 0.7163310036705011,
+      "observed_minus_null_median": 0.14109400029850416,
+      "null_at_or_above": 25,
+      "p_one_sided": 0.026,
+      "group_rho_bootstrap95_low": 0.6531049284996674,
+      "group_rho_bootstrap95_high": 0.8076443355251642,
+      "p_holm_two_directions": 0.026
+    }
+  ]
+}

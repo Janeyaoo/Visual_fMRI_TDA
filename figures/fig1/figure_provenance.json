@@ -1,0 +1,44 @@
+{
+  "scope": "StudyForrest wedge geometry and cross-direction decoding tasks for wedge angle and ring eccentricity.",
+  "figure_mm": [
+    165.1,
+    155.2222
+  ],
+  "panels": {
+    "a": "Native-space visual parcels",
+    "b": "Two residual BOLD signals over five rotations",
+    "c": "Phase-averaged parcel signals",
+    "d": "Held-out group distance matrix, Vietoris–Rips filtration and per-rotation H1 intervals",
+    "e": "Task schematics for clockwise/counterclockwise wedges with four quadrant targets, and expanding/contracting rings with an ordered radial scale from 1 to 16."
+  },
+  "measured_arrays_sha256": "cf61ad18569cd726e08ba5a6ae7e1ea95546c7063501d59501ad27480ca25bc2",
+  "measured_inputs": "provenance.json",
+  "positive_interval_coefficients": 2,
+  "coordinate_coefficients": 47,
+  "screen_direction_convention": "CW and CCW name stimulus rotation on the screen.",
+  "retained_source_tables": {
+    "group_geometry.csv": {
+      "source_path": "visual/replication15/results/unified/replication10/summary.csv",
+      "sha256": "264bd70406e3eef5b787df8cc5cfe1aa0e2c68fba566c71b3c276cafb087c0d6"
+    },
+    "locked_decoding.csv": {
+      "source_path": "visual/replication15/results/unified/quadrants5to10/summary.csv",
+      "sha256": "d99b7c98b2d32a43d1006ce8d53c8209d503682346ba36f5d4236523dd6e2159"
+    },
+    "external_clock.csv": {
+      "source_path": "visual/cneuromod_retinotopy_external/clock_run_qc.csv",
+      "sha256": "8c64799faf1f6327515565d1077ade8bc1633ce3a265ac1132c6fca212f1fafb"
+    }
+  },
+  "examples": "Panels a–d retain the measured examples. Panel e is schematic; no single test frame or fitted prediction is drawn.",
+  "ring_task_source": "https://github.com/psychoinformatics-de/studyforrest-data-phase2/tree/01ed46012d5a6bcb384e8a5e6b0be62824cb09a3/code/stimulus/retinotopic_mapping/videos",
+  "schematic_motion": "Pale and dark blue (wedges) or orange (rings) mark earlier and later positions. Paired arrows indicate separate fits in opposite directions. The 16 radial ranks are interpolated.",
+  "figure_points": [
+    468,
+    440
+  ],
+  "raster_dpi": 1200,
+  "figure_basename": "study_workflow_main2",
+  "appearance": "DejaVu Sans, 11 pt bold panel letters, 8.7 pt bold headings, 7.4 pt axes, 7 pt ticks. A single central arrow introduces analyses d and e.",
+  "filtration": "Full scaled distances determine the filtration. The horizontal axis gives dimensionless r and the vertical axis identifies the rotation direction. Filled and open circles denote birth and death. Labels use four decimal places. CW distances use the same 0 to 1.05 range and orientation as Figure 2a."
+}

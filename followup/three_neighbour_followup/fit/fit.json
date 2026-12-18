@@ -1,0 +1,71 @@
+{
+  "protocol_sha256": "6178cbe9a1a3367c7f19382d61a9842f67042fbeaec7b791ec3c0e893e7a92a8",
+  "code_sha256": "49b5d1f1d3da23344ac85bb8693d3b622f69ca9fc893b7130ed1339aee6e5df7",
+  "discovery_sha256": "06e8c7831c665201fbb94ed036df27cdc82abf844592da0cd865c4ab2a3e7198",
+  "discovery_subjects": [
+    "01",
+    "03",
+    "14",
+    "15",
+    "19"
+  ],
+  "units": "radians",
+  "parameters": {
+    "H1_coordinate": {
+      "retmapclw": {
+        "n": 400,
+        "delta": 0.0892503621498622,
+        "grid_offset": -0.03490658503988659,
+        "mean_cos": -0.0306524487536045,
+        "mean_sin": 0.15927454848832193,
+        "beta_cos": -0.25176570939376935,
+        "beta_sin": -0.07045848745839402,
+        "unrestricted_norm": 0.26143903855674,
+        "cap_applied": false,
+        "grid_correct_discovery": 303,
+        "grid_n_candidates": 91
+      },
+      "retmapccw": {
+        "n": 400,
+        "delta": -0.0674039099135543,
+        "grid_offset": -0.1832595714594046,
+        "mean_cos": -0.08064922507342712,
+        "mean_sin": 0.23018880046905144,
+        "beta_cos": -0.3508069201614799,
+        "beta_sin": -0.10024025607543303,
+        "unrestricted_norm": 0.36484737106254633,
+        "cap_applied": false,
+        "grid_correct_discovery": 314,
+        "grid_n_candidates": 91
+      }
+    },
+    "ROI_template": {
+      "retmapclw": {
+        "n": 400,
+        "delta": 0.09019275056701899,
+        "grid_offset": 0.18762289458939044,
+        "mean_cos": 0.04078289839740581,
+        "mean_sin": -0.027270779803617754,
+        "beta_cos": 0.05973887859761986,
+        "beta_sin": 0.10615457121570286,
+        "unrestricted_norm": 0.12180938636283697,
+        "cap_applied": false,
+        "grid_correct_discovery": 316,
+        "grid_n_candidates": 91
+      },
+      "retmapccw": {
+        "n": 400,
+        "delta": -0.11473294850680213,
+        "grid_offset": -0.1832595714594046,
+        "mean_cos": -0.07856872108419911,
+        "mean_sin": -0.024590185840765433,
+        "beta_cos": 0.06880704667930224,
+        "beta_sin": -0.09273853765285586,
+        "unrestricted_norm": 0.11547660385860785,
+        "cap_applied": false,
+        "grid_correct_discovery": 332,
+        "grid_n_candidates": 91
+      }
+    }
+  }
+}

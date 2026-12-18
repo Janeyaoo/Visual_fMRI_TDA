@@ -1,0 +1,7 @@
+model_1,rule_1,model_0,rule_0,delta_hits,delta_accuracy_pp,improve,tie,worse,p_exact,p_holm
+H1_coordinate,accuracy_grid,H1_coordinate,mean,-49,-3.0625,0,0,10,0.001953125,0.01171875
+ROI_template,accuracy_grid,ROI_template,mean,-2,-0.125,4,1,5,0.8515625,1
+H1_coordinate,accuracy_grid,ROI_template,accuracy_grid,-57,-3.5625,0,1,9,0.00390625,0.01953125
+H1_coordinate,phase_harmonic,H1_coordinate,mean,11,0.6875,5,1,4,0.26171875,1
+ROI_template,phase_harmonic,ROI_template,mean,2,0.125,3,3,4,0.90625,1
+H1_coordinate,phase_harmonic,ROI_template,phase_harmonic,-1,-0.0625,4,3,3,1.0,1

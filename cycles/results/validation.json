@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "train_people": 5,
+  "test_people": {
+    "StudyForrest": 10,
+    "CNeuroMod": 4
+  },
+  "unique_test_frames": {
+    "StudyForrest": 1600,
+    "CNeuroMod": 3696
+  },
+  "cycle_subsets": 21,
+  "direction_fits": 42,
+  "usable_direction_fits": {
+    "h1": 42,
+    "pca": 42
+  },
+  "verified_summary_rows": 30,
+  "verified_subject_scores": 210,
+  "verified_paired_contrasts": 24,
+  "verified_cycle_interactions": 4,
+  "verified_exact_sign_flip_tests": 10,
+  "verified_holm_families": [
+    6,
+    4
+  ],
+  "paired_subject_bootstrap_draws": 20000,
+  "five_cycle_archived_studyforrest_subject_direction_model_rows": 40,
+  "five_cycle_independent_external_aggregate_models": [
+    "h1",
+    "physical"
+  ],
+  "five_cycle_external_max_frame_angle_discrepancy_deg": {
+    "h1": 1.0516032489249483e-12,
+    "physical": 3.694822225952521e-13
+  },
+  "five_cycle_independent_external_frames_per_model": 3696
+}

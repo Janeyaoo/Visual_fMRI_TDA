@@ -1,0 +1,33 @@
+{
+  "source": "retmapclw",
+  "train": [
+    "01",
+    "03",
+    "14",
+    "15",
+    "19"
+  ],
+  "inputs": {
+    "01": "9af99004020d4f9ea7734f9f06019621bec43ff1a85c3b50eaf5f865ee942172",
+    "03": "f1ca1c73b326416152f7b84f60078d8fb1c4e5e9f2ac17b83abc7965418c05b9",
+    "14": "83cfa0fd0da185d15486e69e75d2eeeae97c8a1c517a306b3f6df4fc36722f07",
+    "15": "0b147975afb689c99ada1fafd08edb1a535f7262ea27331217739c95601bae06",
+    "19": "7dd0925872e95078f317e6e5f35d3118b082ec6ae55c53025bc3f417a2b420e9"
+  },
+  "code": {
+    "inference15.py": "4aa71c116aef07a5709b94d73031ab2b60de839c03f54fc330b1a784b1951c4d",
+    "decode.py": "860c2a86b49d87256f471e3ec9685b582d0d9c32ef9194d531f5595548942f7e",
+    "analyze.py": "5ab5520d0d7c2463994d9fcbfccf566830cb3da0818f00d02d2d40bc05e6007f"
+  },
+  "fit": {
+    "usable": true,
+    "reason": "",
+    "birth": 0.7643862962722778,
+    "death": 1.721663475036621,
+    "sign": -1,
+    "intercept": 1.5693012842208511,
+    "phase_fit": 0.9501807865938255,
+    "edges": 41
+  },
+  "model_sha256": "bd4d8fca1d51c80120ba315bff7aedbcf62208583fada553dc8e2254d5b4f43f"
+}

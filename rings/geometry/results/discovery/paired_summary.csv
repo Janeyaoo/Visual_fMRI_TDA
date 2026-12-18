@@ -1,0 +1,3 @@
+metric,role,n_planned,n_usable,median,mean,min,max,positive,zero,negative,p_exact_two_sided,median_exact_ci_low,median_exact_ci_high,median_ci_guaranteed_coverage,median_ci_order_statistic_k,median_bootstrap_low_descriptive,median_bootstrap_high_descriptive
+h1_wedge_minus_ring,primary,5,5,0.04424351453781128,0.015679103136062623,-0.0677294135093689,0.09376406669616699,3,0,2,1.0,-inf,inf,1.0,0,-0.0677294135093689,0.09376406669616699
+seam_ring_minus_wedge,explanatory,5,5,0.012424322642473312,-0.005679348872559581,-0.19387047979650773,0.09161242115892454,3,0,2,1.0,-inf,inf,1.0,0,-0.19387047979650773,0.09161242115892454

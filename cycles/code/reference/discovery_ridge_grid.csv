@@ -1,0 +1,7 @@
+tda,config,hits,error_deg_sum,test_scans,accuracy,mae_deg
+False,"ridge:{""penalty"":0.03,""topology_weight"":0.5}",534,27819.45341094335,10,0.6675,34.77431676367919
+False,"ridge:{""penalty"":0.03,""topology_weight"":1.0}",534,27819.45341094335,10,0.6675,34.77431676367919
+False,"ridge:{""penalty"":0.3,""topology_weight"":0.5}",590,22864.977468170273,10,0.7375,28.58122183521284
+False,"ridge:{""penalty"":0.3,""topology_weight"":1.0}",590,22864.977468170273,10,0.7375,28.58122183521284
+False,"ridge:{""penalty"":3.0,""topology_weight"":0.5}",604,20951.83935783554,10,0.755,26.189799197294423
+False,"ridge:{""penalty"":3.0,""topology_weight"":1.0}",604,20951.83935783554,10,0.755,26.189799197294423

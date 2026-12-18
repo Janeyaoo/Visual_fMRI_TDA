@@ -1,0 +1,16 @@
+target,model,hits,frames,accuracy,mean_angular_error_deg
+both,matched_ablation,1362,1600,0.85125,23.115541277167726
+both,ordinary_selected,1346,1600,0.84125,23.7103125
+both,original_tda,1365,1600,0.853125,24.10717917067919
+both,original_template,1381,1600,0.863125,22.4225
+both,tda_selected,1371,1600,0.856875,22.874608957861348
+retmapccw,matched_ablation,692,800,0.865,23.35492227705886
+retmapccw,ordinary_selected,682,800,0.8525,24.480000000000004
+retmapccw,original_tda,685,800,0.85625,24.61648200813344
+retmapccw,original_template,694,800,0.8675,22.096875
+retmapccw,tda_selected,697,800,0.87125,23.275009766105896
+retmapclw,matched_ablation,670,800,0.8375,22.876160277276593
+retmapclw,ordinary_selected,664,800,0.83,22.940625
+retmapclw,original_tda,680,800,0.85,23.59787633322494
+retmapclw,original_template,687,800,0.85875,22.748125
+retmapclw,tda_selected,674,800,0.8425,22.474208149616796

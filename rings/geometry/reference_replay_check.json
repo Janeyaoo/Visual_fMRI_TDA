@@ -1,0 +1,16 @@
+[
+  {
+    "subject": "01",
+    "task": "retmapclw",
+    "n_values": 1000,
+    "observed": 0.1851269006729126,
+    "max_abs_error": 0.0
+  },
+  {
+    "subject": "01",
+    "task": "retmapccw",
+    "n_values": 1000,
+    "observed": 0.1681760549545288,
+    "max_abs_error": 0.0
+  }
+]

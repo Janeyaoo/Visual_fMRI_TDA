@@ -1,0 +1,7 @@
+cohort,direction,shifts_recomputed,largest_h1_error,largest_rho_error,largest_normalized_h1_error
+discovery5,retmapclw,999,0.0,0.0,3.247402347028583e-15
+discovery5,retmapccw,999,0.0,0.0,7.993605777301127e-15
+replication10,retmapclw,999,0.0,0.0,5.440092820663267e-15
+replication10,retmapccw,999,0.0,0.0,3.552713678800501e-15
+pooled15,retmapclw,999,0.0,0.0,4.163336342344337e-15
+pooled15,retmapccw,999,0.0,0.0,5.551115123125783e-15

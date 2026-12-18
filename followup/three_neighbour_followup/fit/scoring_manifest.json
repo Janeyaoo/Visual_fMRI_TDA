@@ -1,0 +1,19 @@
+{
+  "fit_sha256": "7e8580c2d0cc3c69e57e4f48c2adb1489a2025093fc3db51da11ad447dbed249",
+  "test_sha256": "fb27edf5dfe720fd715ad3a8dc7af96d89eac01db90572d43426bb2a4bd7ba7c",
+  "test_subjects": [
+    "02",
+    "04",
+    "05",
+    "06",
+    "09",
+    "10",
+    "16",
+    "17",
+    "18",
+    "20"
+  ],
+  "rows": 12800,
+  "unique_test_frames": 1600,
+  "summary_sha256": "481df6e44428a6ef9d6f8eb7ec4ec5ae751b033d0b16f62b5782372f485c3f34"
+}

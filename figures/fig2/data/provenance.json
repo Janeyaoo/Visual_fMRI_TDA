@@ -1,0 +1,52 @@
+{
+  "records": {
+    "wedge_distances.csv": {
+      "source": "visual/replication15/results/unified/replication10",
+      "sha256": "aa6e67904e0b5ac4b4be4bb2e60e718cf7b5ea7acb82ede2f43ef06860147a9f"
+    },
+    "wedge_nulls.csv": {
+      "source": "visual/replication15/results/unified/replication10",
+      "sha256": "b80ad2c8d4298d02fd27e981634a2933c940d1bd8c721037d0e2249f07f1994e"
+    },
+    "ring_distances.csv": {
+      "source": "radial_distance/results/group_pair_distances.csv",
+      "sha256": "e38838b1845cf62bf5872a55ab282838e3858ceaa7e0ca2014805d388787e630"
+    },
+    "radial_nulls.csv": {
+      "source": "radial_distance/results/group_cycle_shift_distribution.csv",
+      "sha256": "e98dd5bca382d740bde4b41e807dfdc26052f4ae2e8994e3ec22804c165da2e6"
+    },
+    "radial_summary.csv": {
+      "source": "radial_distance/results/group_summary.csv",
+      "sha256": "e7e1279527ce4bed0e8ce65c7deb77850d07a7a8b6b1cd06573802a6dffa3137"
+    },
+    "h1_null.npz": {
+      "source": "rings/geometry/results/heldout/h1_null.npz",
+      "sha256": "df533099eebf5a18e1784f413dc7f52a69cf3b7d8b4ac1dda5a854c88d735873"
+    },
+    "participant_pairs.csv": {
+      "source": "rings/geometry/results/heldout/participant_pairs.csv",
+      "sha256": "dbcbfdaa8b6b1f7b5b45062076b07fa233207f7fbbf7b7668be94dbd0f26a195"
+    },
+    "paired_summary.csv": {
+      "source": "rings/geometry/results/heldout/paired_summary.csv",
+      "sha256": "90b4cc2efc9e96d2c5ca69d59e4006c3ccb3614a6f75e0d2dacbe3e934fce658"
+    },
+    "radial_mae.csv": {
+      "source": "rings/decoding/results/test10/participant_scores.csv",
+      "sha256": "fd8a3f2c7f46296f791fa3ddeae6944675f63161af08be17e23bef947089baca"
+    }
+  },
+  "cohort": [
+    "02",
+    "04",
+    "05",
+    "06",
+    "09",
+    "10",
+    "16",
+    "17",
+    "18",
+    "20"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "selection_file_sha256": "31a81ed4a5cbc8bd6be7d0c41ecf150a1c8ac05e04df17d0873ed67f332540a6",
+  "method_file_sha256": "087ae74e16d01c94a2fbc8be61daa82cd5564ddb50f97f4e97af72f6bcddf956",
+  "protocol_sha256": "41a76158dd660a5d899231ac310b34a07098cb6d7f69bdc72adee1ad4ba805e9",
+  "base_inputs_sha256": {
+    "frame_index.csv.gz": "ecdf9da8fd505844de3f6781bbce0dfb35dbde370695229f5aa946c56713f1c5",
+    "subsets.csv": "ab10755d3d5e9256976778a18970856c27ed4e2dc2b09ea39860ad3cf7762301",
+    "predictions.npz": "eb6573e8df879e288728b1e8670596b920bca376f48ff167b18155adc2bfbe9e",
+    "summary.csv": "372115db1543eed0bfb6c5b206cae98469aaa61d353e6ec6149c2d8d07e1553c",
+    "subject_scores.csv": "7bf00ebddf16a6edd973086e081cfb6bc1193c0ae3d297d902948a906aee5892"
+  }
+}

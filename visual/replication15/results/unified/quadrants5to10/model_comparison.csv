@@ -1,0 +1,3 @@
+source,target,n_subjects,mean_delta,h1_wins,ties,n_exchanges,p_h1_greater,p_two_sided,p_h1_greater_holm_two
+retmapccw,retmapclw,10,0.0,3,3,1024,0.5859375,1.0,1.0
+retmapclw,retmapccw,10,-0.04625,1,1,1024,0.998046875,0.0078125,1.0

@@ -1,0 +1,36 @@
+{
+  "rows": 8000,
+  "unique_test_frames": 1600,
+  "subjects": [
+    "02",
+    "04",
+    "05",
+    "06",
+    "09",
+    "10",
+    "16",
+    "17",
+    "18",
+    "20"
+  ],
+  "sha256": "aea71a755e2a5d7f6e27765fc88c1c8a47852cb9fa04d957e1200a353a2e9df5",
+  "previous_sha256": "589285edbef1317b3fb32c79d660761c504ffe079ce7b89cdd58d04337b9398d",
+  "benchmark_agreement": true,
+  "max_reference_error_radians": {
+    "original_tda": 0.0,
+    "original_template": 0.0
+  },
+  "controls": {
+    "original_tda": "tda_selected",
+    "original_template": "ordinary_selected"
+  },
+  "bootstrap_draws": 100000,
+  "bootstrap_seed": 20261202,
+  "bootstrap_unit": "Participant. Percentile intervals are pointwise.",
+  "within_person_intervals": "Exploratory exact percentile bootstrap of five paired cycles within each direction. Assumes cycle exchangeability and does not estimate population uncertainty.",
+  "p_value_null": "The paired models are exchangeable within a participant.",
+  "holm_families": {
+    "both_directions_4": 4,
+    "direction_specific_8": 8
+  }
+}

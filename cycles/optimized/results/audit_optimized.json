@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "development_lock_verification": {
+    "selection": {
+      "2": "rank_fourier2",
+      "3": "rank_fourier2",
+      "5": "rank_fourier3"
+    },
+    "discovery_participants": [
+      "01",
+      "03",
+      "14",
+      "15",
+      "19"
+    ],
+    "discovery_candidate_scores_verified": 24,
+    "discovery_folds_scored": 1680,
+    "test_direction_fits_verified": 42,
+    "baseline_input_hashes_verified": 5
+  },
+  "unique_test_frames": {
+    "StudyForrest": 1600,
+    "CNeuroMod": 3696
+  },
+  "optimized_frame_predictions": 111216,
+  "original_summary_rows_preserved": 30,
+  "original_participant_rows_preserved": 210,
+  "recomputed_summary_rows": 36,
+  "recomputed_participant_rows": 252,
+  "paired_comparisons": 30,
+  "matched_physical_conditions": 6,
+  "matched_physical_participant_rows": 42,
+  "exact_two_sided_tests": 6,
+  "holm_family_size": 6,
+  "paired_bootstrap_draws": 20000,
+  "labels_removed_replay": {
+    "status": "passed",
+    "original_index_truth_fields_removed": [
+      "truth_deg",
+      "truth_quadrant"
+    ],
+    "external_target_angle_values_replaced_by": "NaN",
+    "models": [
+      "h1_opt",
+      "physical_matched"
+    ],
+    "identical_predictions_per_model": 111216
+  }
+}

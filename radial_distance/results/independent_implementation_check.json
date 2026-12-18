@@ -1,0 +1,8 @@
+{
+  "all_group_spearman_values_checked": 2000,
+  "max_absolute_difference": 3.3306690738754696e-16,
+  "null_exceedances": {
+    "Expansion": 0,
+    "Contraction": 25
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "stage": "heldout",
+  "people": [
+    "02",
+    "04",
+    "05",
+    "06",
+    "09",
+    "10",
+    "16",
+    "17",
+    "18",
+    "20"
+  ],
+  "subject_count": 10,
+  "permutations": 999,
+  "wedge_seed": 20261201,
+  "ring_seed": 20261204,
+  "bootstrap_seed": 20261205,
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.11.15 | packaged by conda-forge | (main, Mar  5 2026, 16:59:26) [Clang 19.1.7 ]",
+  "versions": {
+    "numpy": "1.26.4",
+    "nibabel": "5.3.3",
+    "scipy": "1.13.1",
+    "ripser": "0.6.14",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.5.2",
+    "persim": "0.3.8"
+  },
+  "lock_sha256": "70f3273fa33d2650ad642cae36042fdc4ff355278f75a4ed3a21a47a6dd802f5",
+  "verified_original_wedge_values": 20,
+  "outputs": {
+    "archive_wedge_verification.csv": "bfcc113af2082a17976c4ad762f3a2959fdbe50fd353a5b4737e422547306290",
+    "h1_null.npz": "df533099eebf5a18e1784f413dc7f52a69cf3b7d8b4ac1dda5a854c88d735873",
+    "observed_pair_distances.csv.gz": "2e9d239f524ad2a8e792b0e8478f1341cd898b5896562ad8c80ead6500318dbc",
+    "paired_summary.csv": "90b4cc2efc9e96d2c5ca69d59e4006c3ccb3614a6f75e0d2dacbe3e934fce658",
+    "participant_pairs.csv": "dbcbfdaa8b6b1f7b5b45062076b07fa233207f7fbbf7b7668be94dbd0f26a195",
+    "scan_qc.csv": "f13b02354cfcd6728b32e0a2a338e65a375b5c4140f099a374b4ec9d0fac79c3",
+    "scans.csv": "b3565f756b73b9082b258d5d2a6607b274f1004673a41ba9143ec927f716f38f",
+    "shifts.npz": "df3b85696eda7aee2be6f8d21d5a59d297b85d5ce5f03841bac360b9da5ef707"
+  }
+}

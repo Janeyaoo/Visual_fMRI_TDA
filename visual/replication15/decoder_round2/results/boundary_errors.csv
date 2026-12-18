@@ -1,0 +1,7 @@
+target,distance_to_boundary_deg,frames,h1_hits,previous_ordinary_hits,corrected_previous_error,introduced_error
+both,11.25,800,605,609,38,42
+both,33.75,800,766,772,6,12
+retmapccw,11.25,400,310,304,22,16
+retmapccw,33.75,400,387,390,3,6
+retmapclw,11.25,400,295,305,16,26
+retmapclw,33.75,400,379,382,3,6

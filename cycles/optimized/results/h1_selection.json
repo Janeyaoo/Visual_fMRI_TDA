@@ -1,0 +1,49 @@
+{
+  "selected": {
+    "2": "rank_fourier2",
+    "3": "rank_fourier2",
+    "5": "rank_fourier3"
+  },
+  "candidates": [
+    "native_knn3",
+    "native_fourier1",
+    "native_fourier2",
+    "native_fourier3",
+    "rank_knn3",
+    "rank_fourier1",
+    "rank_fourier2",
+    "rank_fourier3"
+  ],
+  "training_subjects": [
+    "01",
+    "03",
+    "14",
+    "15",
+    "19"
+  ],
+  "source_directions": [
+    "retmapclw",
+    "retmapccw"
+  ],
+  "unique_discovery_frames": 800,
+  "selection_order": [
+    "highest_hits",
+    "lowest_circular_mae",
+    "candidate_order"
+  ],
+  "readout_grid_centers_deg": {
+    "start": 0.25,
+    "step": 0.5,
+    "length": 720
+  },
+  "circular_rank_tie_tolerance_rad": 1e-08,
+  "sha256": {
+    "protocol": "74c8da35fae518d0e7a79a7d887f3a2ffed1b0628fe7a99da9b79632ca00a0d4",
+    "h1_optimize.py": "087ae74e16d01c94a2fbc8be61daa82cd5564ddb50f97f4e97af72f6bcddf956",
+    "coordinates.py": "f696c1ce32e3c0b258f45305980c083f2fa34fd68a81851ad78e0fae271179b2",
+    "run_benchmark.py": "216388db4feb019782c38529d3c707411d7a8e58bfe027e7fea72865c568cbce",
+    "discovery_inputs.csv": "e1719f62b1cebf3c9f6cb36048c72697422036f4b52045c111527f8b4afc7416",
+    "h1_dev_folds.csv": "e58d0633938e0945bd51f291a8f23f1ec9c6356506ffa64b0053c8113099bb3e",
+    "h1_dev_grid.csv": "57fa5b0f2d6bdbe5646e8f519f3eb05f166912f690b72b6c00a224ecb653dd28"
+  }
+}

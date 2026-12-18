@@ -1,0 +1,3 @@
+matrix,rotation,permutations,lifetime_min,lifetime_max,phase_alignment_R_min,phase_alignment_R_max,posthoc_aligned_MAE_deg_min,posthoc_aligned_MAE_deg_max,positive_gaps_min,positive_gaps_max,tied_gaps_min,tied_gaps_max,negative_gaps_min,negative_gaps_max,winding_min,winding_max,pairwise_circular_dist_discrepancy_deg_min,pairwise_circular_dist_discrepancy_deg_max
+A,retmapclw,10,0.9572771787643433,0.9572771787643433,0.9501807865938249,0.950180786593826,15.77715968212623,15.777159682126449,16,16,0,0,0,0,1.0,1.0,0.0,8.142219984546603e-13
+B,retmapccw,10,0.8818546533584595,0.8818546533584595,0.9772178639998476,0.9772178639998487,10.070713698167152,10.070713698167358,15,15,1,1,0,0,1.0,1.0000000000000002,0.0,1.2213329976819904e-12

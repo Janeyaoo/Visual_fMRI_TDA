@@ -1,0 +1,16 @@
+{
+  "both_H1_pass": true,
+  "four_criteria_pass": false,
+  "subjects": [
+    "01",
+    "03",
+    "14",
+    "15",
+    "19"
+  ],
+  "physical_offset": 15,
+  "discovery5_offset": 14,
+  "original_two_person_offset": 14,
+  "permutations": 999,
+  "random_seed": 20261201
+}

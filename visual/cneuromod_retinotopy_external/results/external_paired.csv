@@ -1,0 +1,13 @@
+target,control,delta_ba_pp,wins,ties,p_one_sided,p_holm_within_scope
+both,original_template,1.0615530303030307,3,0,0.25,0.75
+both,matched_ablation,-0.07670454545454508,2,0,0.625,1.0
+both,ordinary_selected,-0.08380681818181968,1,0,0.5625,1.0
+both,original_tda,3.2414772727272725,4,0,0.0625,0.25
+retmapccw,original_template,0.7743055555555575,3,0,0.3125,0.625
+retmapccw,matched_ablation,0.44444444444444453,3,0,0.3125,0.625
+retmapccw,ordinary_selected,1.5364583333333348,3,0,0.125,0.5
+retmapccw,original_tda,2.272569444444444,3,0,0.125,0.5
+retmapclw,original_template,1.1666666666666659,3,0,0.3125,0.9375
+retmapclw,matched_ablation,-0.5364583333333339,2,0,0.6875,1.0
+retmapclw,ordinary_selected,-1.4548611111111112,1,0,0.75,1.0
+retmapclw,original_tda,3.77777777777778,4,0,0.0625,0.25

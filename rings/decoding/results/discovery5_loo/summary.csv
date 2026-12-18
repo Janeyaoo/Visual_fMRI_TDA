@@ -1,0 +1,4 @@
+target,participants,frames,mean_person_mae,baseline_mae,improvement_over_midpoint,participants_below_midpoint
+retmapcon,5,400,2.3323136967365867,4.0,1.667686303263413,5
+retmapexp,5,400,2.1225162822255337,4.0,1.8774837177744665,5
+both,5,800,2.2274149894810606,4.0,1.7725850105189394,5

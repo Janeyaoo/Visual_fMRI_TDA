@@ -1,0 +1,3 @@
+direction,n_participants,n_pairs,n_cycles,n_permutations,observed_rho,null_median_rho,null_95th_percentile,observed_minus_null_median,null_at_or_above,p_one_sided,group_rho_bootstrap95_low,group_rho_bootstrap95_high,p_holm_two_directions
+Expansion,10,120,5,999,0.8559646894344806,0.6350066869899467,0.7372928634024725,0.2209580024445339,0,0.001,0.8217821538058656,0.8772906689020482,0.002
+Contraction,10,120,5,999,0.7412212071335987,0.6001272068350946,0.7163310036705011,0.14109400029850416,25,0.026,0.6531049284996674,0.8076443355251642,0.026
