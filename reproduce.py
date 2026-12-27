@@ -118,14 +118,24 @@ def run(mode, out):
         if mode in ['supplement','analysis','all']:
             call(ROOT/'analysis/reproduce.py', '--study', ROOT, '--simulate',
                  '--bundled-rings', '--out', out/'supplement')
-        if mode in ['tables','all','analysis']:
-            call(ROOT/'tables.py', out/'tables')
+        if mode in ['tables','all','analysis','appendix']:
+            flags=['--appendix-only'] if mode=='appendix' else []
+            call(ROOT/'tables.py', out/'tables','--details',out/'appendix',*flags)
+            reference=Path('appendix/results')
+            for csv in sorted((ROOT/reference).rglob('*.csv')):
+                check(out/'appendix'/csv.relative_to(ROOT/reference),csv.relative_to(ROOT))
+            summary=Path('b4/summary.json')
+            if json.loads((out/'appendix'/summary).read_text())!=json.loads((ROOT/reference/summary).read_text()):
+                raise ValueError('Largest-component summary mismatch')
         if mode in ['tables','all','analysis','supplement']:
             source = ROOT/'analysis' if mode=='tables' else out/'supplement'
             call(ROOT/'r6_tables.py', out/'tables', '--results', source)
             expected = {'Table_2.csv','Table_3.csv'} if mode=='supplement' else {
                 p.name for p in (ROOT/'tables').glob('*.csv')
             }
+        if mode=='appendix':
+            expected={'Table_A4.csv','Table_B1.csv','Table_B4.csv'}
+        if mode in ['tables','all','analysis','supplement','appendix']:
             if {p.name for p in (out/'tables').glob('*.csv')} != expected:
                 raise ValueError('Unexpected set of exported tables')
             for name in sorted(expected):
@@ -135,14 +145,14 @@ def run(mode, out):
 if __name__=='__main__':
     if not __debug__: raise SystemExit('Use Python without -O to retain scientific assertions.')
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('mode',choices=['verify','prepare','figures','tables','supplement','analysis','all'])
+    parser.add_argument('mode',choices=['verify','prepare','figures','tables','appendix','supplement','analysis','all'])
     parser.add_argument('--out',type=Path,default=Path('reproduced'),help='New directory for results')
     args=parser.parse_args()
     verify()
     if args.mode=='prepare':
         args.out.mkdir(parents=True,exist_ok=False)
         prepare(args.out.resolve())
-        for folder in ['analysis', 'tables']:
+        for folder in ['analysis', 'tables', 'appendix']:
             shutil.copytree(ROOT/folder, args.out/folder, ignore=shutil.ignore_patterns('.*','__pycache__'))
         for script in ['tables.py','r6_tables.py','prepare_external.py']:
             shutil.copyfile(ROOT/script,args.out/script)

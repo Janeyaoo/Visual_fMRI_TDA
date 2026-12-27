@@ -23,7 +23,7 @@
   "geometry_reversal_csv_sha256": "d644b895c04156ea80bf83d5420fb1bcfbd075d2fea36d7ea96957aaaf8e25c5",
   "geometry_all_90_paired_values_max_abs_diff_deg": 7.105427357601002e-14,
   "input_sha256": {
-    "tables/Table_B1.csv": "753fc86d53af1ad8769479ab8adebab2879fb587b03fe07d826ed3d7fefdf338",
+    "tables/Table_B1.csv": "61e92e12c64e72eeb5db42d4f3e99577df6f5fde2cc7bcab37879a831aa930c9",
     "rings/data/regional/sub-01/retmapexp.npz": "051ca958dddd242086f8f022f0804306b0e6f5f223b1ed3a058afc189b16848b",
     "rings/data/regional/sub-01/retmapcon.npz": "54204b4de71ec404c5e78a2b64e17633e1da2bdcd99fe7720e48a4d7ed6d18bb",
     "rings/data/regional/sub-03/retmapexp.npz": "70ea81b0562a54a10a8e16937226dff97722c1eff37116dfae1694718ae47ff8",

@@ -1,0 +1,27 @@
+{
+  "all": {
+    "runs": 30,
+    "valid_frames": 2377,
+    "significant": 28
+  },
+  "discovery5": {
+    "runs": 10,
+    "valid_frames": 791,
+    "significant": 10
+  },
+  "heldout10": {
+    "runs": 20,
+    "valid_frames": 1586,
+    "significant": 18
+  },
+  "recovered": {
+    "runs": 13,
+    "valid_frames": 1017,
+    "significant": 12
+  },
+  "originally_connected": {
+    "runs": 17,
+    "valid_frames": 1360,
+    "significant": 16
+  }
+}

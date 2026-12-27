@@ -1,4 +1,4 @@
-# R6 results by figure, table and section
+# R12 results by figure, table and section
 
 All paths start at the archive root. The study labels below follow the current manuscript. Historical filenames such as plot_figure4.py and study_workflow_main2.pdf are retained to keep the export code and its source records together.
 
@@ -13,17 +13,17 @@ All paths start at the archive root. The study labels below follow the current m
 | A.1 | [Locked predictions](tables/Table_A1.csv) | visual/replication15/frame_counts.py aggregates [frame predictions](followup/three_neighbour_followup/fit/inputs/). Discovery uses leave-one-participant-out predictions. The combined sample is descriptive. |
 | A.2 | [StudyForrest scores](tables/Table_A2.csv) | visual/replication15 contains decoder_improvement, decoder_round2 and decoder_fusion. The latter stores discovery and held-out blends separately. |
 | A.3 | [Transfer scores](tables/Table_A3.csv) | [External scores](visual/cneuromod_retinotopy_external/results/external_scores.csv) and [blends](visual/replication15/decoder_fusion/results/scores.csv). Use participant-averaged balanced accuracy. |
-| A.4 | [Paired contrasts](tables/Table_A4.csv) | [StudyForrest](visual/replication15/decoder_round2/results/audit/paired_comparisons.csv), [CNeuroMod](visual/cneuromod_retinotopy_external/results/external_paired.csv), [selected blend](visual/replication15/decoder_fusion/results/paired.csv) and [equal weights](visual/replication15/decoder_fusion/results/equal_weight_details.csv). Blank cells have no reported estimate or test. |
-| B.1 | [Participant geometry](tables/Table_B1.csv) | rings/geometry/results and rings/decoding/results provide distances and radial rank errors. [Ring reversal](ring_phase/paired.csv) compares radius and elapsed time only in the ten held-out participants. |
+| A.4 | [All 20 paired contrasts](tables/Table_A4.csv) | [Participant differences](appendix/results/a4/A4_participant_differences.csv) and [test families, intervals and seeds](appendix/results/a4/A4_inference.csv). See [calculation](appendix/complete_a4.py). |
+| B.1 | [Participant geometry and reversal](tables/Table_B1.csv) | rings/geometry/results and rings/decoding/results give geometry and rank errors. [Discovery folds](appendix/results/b1/folds.csv), [discovery scores](appendix/results/b1/discovery_paired.csv) and [held-out scores](ring_phase/paired.csv) document the two training designs. |
 | B.2 | [Matched Fourier control](tables/Table_B2.csv) | cycles/optimized/results/contrasts.csv compares optimized vs original H1. readout_control.csv compares ranks vs physical angles using the matched readout. |
 | B.3 | [Template phases](tables/Table_B3.csv) | followup/withheld_angles/templates fits anonymous matrices. tables.py aligns seed 0 after fitting. All ten permutations are retained in evaluation/. |
-| B.4 | [Individual runs](tables/Table_B4.csv) | followup/withheld_angles/frames contains shuffled matrices, unblinding key and [scores](followup/withheld_angles/frames/run_scores.csv). Disconnected runs have no complete coordinate. |
+| B.4 | [Midpoint and largest connected component](tables/Table_B4.csv) | [Full-frame reference](appendix/results/Table_B4_full_frame.csv) for 15/30. [Component fits](appendix/results/b4/geometry.csv), [mask](appendix/results/b4/frame_mask.csv) and [separate correction](appendix/results/b4/summary.json) for 28/30. [Reproduction details](appendix/README.md). |
 
 ## Additional results in the text
 
 - Section 4.1 uses [wedge group rows](visual/replication15/results/unified/replication10/summary.csv), [paired endpoint tests](rings/geometry/results/heldout/paired_summary.csv) and [radial distance agreement](radial_distance/results/group_summary.csv). The primary joint wedge criterion was unmet.
 - Section 4.2 includes [template diagnostics](followup/withheld_angles/templates/evaluation/scores.csv), [frame summaries](followup/withheld_angles/frames/summary.csv) and [ring phase results](ring_phase/summary.json).
-- Section 4.3 includes [three-neighbour calibration](followup/three_neighbour_followup/fit/heldout_scores.csv) and [paired tests](followup/three_neighbour_followup/paired_tests.csv). The 60% H1 blend was selected in discovery. The 50% blend uses fixed weights.
+- Section 4.3 includes [three-neighbour calibration](followup/three_neighbour_followup/fit/heldout_scores.csv) and [paired tests](followup/three_neighbour_followup/paired_tests.csv). Across the six calibration tests, grid-corrected H1 trailed H1 with the circular-mean offset by 3.0625 percentage points and the grid-corrected physical template by 3.5625 points (Holm p = 0.01171875 and 0.01953125). The other four adjusted p values were 1. The 60% H1 blend was selected in discovery. The 50% blend uses fixed weights.
 - Section 4.4 uses [training subsets](cycles/results/subsets.csv) and [participant scores](cycles/optimized/results/subject_scores.csv). All ten two-cycle and ten three-cycle subsets and the single five-cycle set share the same test frames.
 
 ## Supplementary experiments

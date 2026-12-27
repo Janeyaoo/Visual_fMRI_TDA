@@ -1,8 +1,8 @@
 # Spatial Information in Persistent Loops of Human Visual fMRI Responses
 
-## R6 supplementary experiments
+## R12 supplementary experiments
 
-The code and derived data here cover the paired decoder comparison, endpoint and reversal checks, simulation, random angle reassignments and cross-session ring analyses. [The result map](../RESULTS.md) links them to the main analyses and appendix tables. The section and table numbers below follow the R6 manuscript.
+The code and derived data here cover the paired decoder comparison, endpoint and reversal checks, simulation, random angle reassignments and cross-session ring analyses. [The result map](../RESULTS.md) links them to the main analyses and appendix tables. The section and table numbers below follow the R12 manuscript.
 
 ### Offline commands
 

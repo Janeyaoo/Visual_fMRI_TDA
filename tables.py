@@ -1,6 +1,6 @@
 """Export full-precision table data from archived numerical results."""
 from pathlib import Path
-import sys
+import argparse, shutil, subprocess, sys, tempfile
 import numpy as np
 import pandas as pd
 
@@ -11,7 +11,17 @@ blends=sf/'decoder_fusion/results'
 external=root/'visual/cneuromod_retinotopy_external/results'
 opt=root/'cycles/optimized/results'
 blind=root/'followup/withheld_angles'
-out=Path(sys.argv[1])
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('out',type=Path)
+parser.add_argument('--appendix-only',action='store_true',help='Export the three updated appendix tables')
+parser.add_argument('--details',type=Path,help='New directory for appendix audit files')
+args=parser.parse_args()
+if not __debug__:
+    parser.error('Run without -O to retain numerical checks')
+out=args.out.resolve()
+details=args.details.resolve() if args.details else out/'appendix'
+updated={'Table_A4','Table_B1','Table_B4'}
+provisional={}
 out.mkdir(parents=True,exist_ok=False)
 
 def read(p):
@@ -19,6 +29,11 @@ def read(p):
 
 def save(name,df,n):
     assert len(df)==n,(name,len(df),n)
+    if name in updated:
+        provisional[name]=df
+        return
+    if args.appendix_only:
+        return
     df.to_csv(out/(name+'.csv'),index=False)
     print(name,len(df))
 
@@ -90,3 +105,24 @@ save('Table_B3',pd.concat(phases),32)
 runs=read(blind/'frames/run_scores.csv')
 assert runs.usable.sum()==17 and (runs.holm_30<=.05).sum()==15
 save('Table_B4',runs,30)
+
+# Rebuild the former tables first. None of the final table exports serve as inputs.
+def complete_appendix():
+    def call(script,*args):
+        subprocess.run([sys.executable,'-B',root/'appendix'/script,*args],check=True)
+    details.mkdir(parents=True,exist_ok=False)
+    full=details/'Table_B4_full_frame.csv'
+    provisional['Table_B4'].to_csv(full,index=False)
+    with tempfile.TemporaryDirectory() as scratch:
+        for name,script in [('Table_A4','complete_a4.py'),('Table_B1','b1_discovery_loo.py')]:
+            baseline=Path(scratch)/(name+'.csv')
+            provisional[name].to_csv(baseline,index=False)
+            call(script,'--repo',root,'--baseline',baseline,'--out',details/name[-2:].lower())
+    call('check_predictions.py',root,details/'a4/Table_A4.csv')
+    call('midpoint_lcc.py','--baseline',full,'--out',details/'b4')
+    for name,path in [('Table_A4','a4/Table_A4.csv'),('Table_B1','b1/Table_B1_completed.csv'),
+                      ('Table_B4','b4/Table_B4.csv')]:
+        shutil.move(details/path,out/(name+'.csv'))
+        print(name,len(provisional[name]))
+
+complete_appendix()

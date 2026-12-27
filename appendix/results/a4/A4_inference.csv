@@ -1,0 +1,21 @@
+cohort,model,comparator,delta_pp,ci_low_pp,ci_high_pp,p_one_sided,p_holm,metric,participants,resamples,seed,tail,signs,holm_family,added
+studyforrest10,h1,physical,-0.625,-2.0625,0.875,0.8037109375,0.8037109375,frame_accuracy,10,100000,20261202,823,1024,studyforrest10_ensemble,none
+studyforrest10,h1,single_h1,0.375,-1.0625,1.9375,0.3515625,0.703125,frame_accuracy,10,100000,20261202,360,1024,studyforrest10_ensemble,none
+studyforrest10,h1,weighted,1.5625,0.25,2.875,0.03515625,0.140625,frame_accuracy,10,100000,20261202,36,1024,studyforrest10_ensemble,none
+studyforrest10,h1,ablation,0.5625,-0.3125,1.375,0.15234375,0.45703125,frame_accuracy,10,100000,20261202,156,1024,studyforrest10_ensemble,none
+studyforrest10,fusion_h1,physical,-0.3124999999999978,-1.562499999999997,0.9375000000000022,0.712890625,1.0,frame_accuracy,10,20000,20261202,730,1024,fusion_h1_both_cohorts,none
+studyforrest10,fusion_h1,fusion_ablation_same,0.375000000000002,-0.3749999999999975,1.0625000000000029,0.212890625,1.0,frame_accuracy,10,20000,20261202,218,1024,fusion_h1_both_cohorts,none
+studyforrest10,fusion_h1,fusion_ablation_tuned,0.062500000000002,-0.874999999999997,0.9375000000000022,0.5,1.0,frame_accuracy,10,20000,20261202,512,1024,fusion_h1_both_cohorts,none
+studyforrest10,fusion_equal_h1,physical,0.1250000000000017,-0.7499999999999996,1.0625000000000018,0.4501953125,1.0,frame_accuracy,10,20000,20261202,461,1024,fusion_equal_h1_both_cohorts,p_one_sided and p_holm
+studyforrest10,fusion_equal_h1,h1,0.7500000000000007,0.0625000000000008,1.562500000000002,0.0615234375,0.3076171875,frame_accuracy,10,20000,20261202,63,1024,fusion_equal_h1_both_cohorts,p_one_sided and p_holm
+studyforrest10,fusion_equal_h1,fusion_equal_ablation,0.8750000000000002,0.2500000000000024,1.3750000000000009,0.017578125,0.10546875,frame_accuracy,10,20000,20261202,18,1024,fusion_equal_h1_both_cohorts,p_one_sided and p_holm
+cneuromod4,h1,physical,1.0615530303030307,-1.7732007575757576,3.3967803030303028,0.25,0.75,balanced_accuracy,4,100000,20261227,4,16,cneuromod4_ensemble,CI
+cneuromod4,h1,single_h1,3.2414772727272725,1.5520833333333335,4.930871212121212,0.0625,0.25,balanced_accuracy,4,100000,20261227,1,16,cneuromod4_ensemble,CI
+cneuromod4,h1,weighted,-0.0838068181818196,-2.3082386363636362,2.602272727272727,0.5625,1.0,balanced_accuracy,4,100000,20261227,9,16,cneuromod4_ensemble,CI
+cneuromod4,h1,ablation,-0.076704545454545,-1.496212121212121,1.0615530303030303,0.625,1.0,balanced_accuracy,4,100000,20261227,10,16,cneuromod4_ensemble,CI
+cneuromod4,fusion_h1,physical,1.0307765151515158,-0.4280303030303078,2.1780303030303036,0.1875,1.0,balanced_accuracy,4,20000,20261202,3,16,fusion_h1_both_cohorts,none
+cneuromod4,fusion_h1,fusion_ablation_same,0.24337121212121,-0.5028409090909125,0.9734848484848456,0.3125,1.0,balanced_accuracy,4,20000,20261202,5,16,fusion_h1_both_cohorts,none
+cneuromod4,fusion_h1,fusion_ablation_tuned,-0.1567234848484838,-1.5795454545454557,1.266098484848488,0.5625,1.0,balanced_accuracy,4,20000,20261202,9,16,fusion_h1_both_cohorts,none
+cneuromod4,fusion_equal_h1,physical,0.6377840909090909,-0.8674242424242473,1.8006628787878816,0.25,1.0,balanced_accuracy,4,20000,20261202,4,16,fusion_equal_h1_both_cohorts,p_one_sided and p_holm
+cneuromod4,fusion_equal_h1,h1,-0.4237689393939398,-1.6770833333333346,1.0852272727272765,0.75,1.0,balanced_accuracy,4,20000,20261202,12,16,fusion_equal_h1_both_cohorts,p_one_sided and p_holm
+cneuromod4,fusion_equal_h1,fusion_equal_ablation,-0.1993371212121203,-0.4195075757575772,0.1254734848484845,0.875,1.0,balanced_accuracy,4,20000,20261202,14,16,fusion_equal_h1_both_cohorts,p_one_sided and p_holm
