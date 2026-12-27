@@ -1,12 +1,18 @@
-# Decoding Visual Position from Human fMRI Responses Using Persistent Homology
+# Spatial Information in Persistent Loops of Human Visual fMRI Responses
 
-Research data and code for the three figures, Table 1 and Appendices A and B of the manuscript. [中文说明](README_zh.md) · [Result map](RESULTS.md) · [Data sources and terms](SOURCES.md) · [Validation](VALIDATION.md)
+This repository accompanies the R6 manuscript. It contains the regional measurements, analysis code, derived results and plotting inputs for three figures, three main tables and eight appendix tables.
 
-**To inspect the results**, open the nine CSV files in [tables](tables/) and the submitted-size artwork in [figures/reference](figures/reference/). No software installation or MRI download is needed to read these results. For the 30 individual wedge scans, see [Table B.4](tables/Table_B4.csv). Rows with disconnected graphs are retained.
+[中文说明](README_zh.md) · [Results by section](RESULTS.md) · [Data sources and terms](SOURCES.md) · [Validation](VALIDATION.md)
 
-## Run locally
+## Read the results
 
-Tested with Python 3.11.15 on macOS arm64. From the unpacked folder, use a terminal. The checksum check uses the standard library. Install the pinned scientific packages once. The main workflow then runs offline.
+- [Manuscript tables](tables/) and [reference figures](figures/reference/) open without running the code. The [figure guide](figures/README.md) describes each source and the rendering environment.
+- [Table 2](tables/Table_2.csv) reports endpoint separation and the radius comparison in ten held-out StudyForrest participants. [Table 3](tables/Table_3.csv) reports the cross-session comparison for four CNeuroMod participants. At a 6 s lag, matching opposite sweeps by radius reduced mean arc distance by 64.46° and 46.64°, respectively, relative to matching by elapsed time. Both differences were smaller at 8 s.
+- The [analysis supplement](analysis/) includes the haemodynamic simulation, checks at 4, 6 and 8 s, locked decoder contrasts, 1,999 angle reassignments and session-level fits. In [Table B.4](tables/Table_B4.csv), scans with disconnected graphs remain in the denominator.
+
+## Reproduce locally
+
+The checksum check uses the Python standard library. After installing the pinned dependencies, the main workflow runs offline. Use Python 3.11 with assertions enabled and choose a new output directory each time.
 
 ```sh
 python3.11 -m venv .venv
@@ -16,25 +22,19 @@ python -m pip install -r requirements.txt
 python reproduce.py all --out reproduced
 ```
 
-Choose a new output directory for each run. A failed command leaves its diagnostics in run.log under that directory. Keep assertions enabled. For a shorter run choose one command below.
+For a shorter run, replace the last command with one of these.
 
-```sh
-python reproduce.py tables --out table_check
-python reproduce.py figures --out figure_check
-python reproduce.py analysis --out analysis_check
-```
+| Command | What it checks |
+| --- | --- |
+| `python reproduce.py tables --out table_check` | Export all 11 tables from archived numerical results and compare them to the published CSVs. |
+| `python reproduce.py supplement --out ring_check` | Refit the supplementary analyses, rerun the simulation, check the archived results and regenerate Tables 2 and 3 from fresh outputs. |
+| `python reproduce.py figures --out figure_check` | Regenerate the three figures, check the underlying inputs and compare bar values. |
+| `python reproduce.py analysis --out analysis_check` | Rerun the numerical pipeline, including the supplement and all tables. |
 
-- **tables** exports nine full-precision CSVs from archived inputs and compares them to the distributed tables. Each row represents a model, condition, participant or run. See [RESULTS.md](RESULTS.md) for units.
-- **figures** draws the three figures from their archived numerical inputs and checks plotted decoding values. Figure 1 uses a measured slice and overlays plus task schematics. Its optional SVG converter is rsvg-convert. The Matplotlib PDF fallback worked on the test machine.
-- **analysis** reruns wedge and ring analyses, both phase diagnostics, calibration, held-out prediction from frozen models, cross-study transfer, blends and the training-cycle benchmark. It checks numerical outputs against the archive and runs the table export. Comparison tolerance for CSV outputs is 1e-7 absolute and 1e-8 relative. Individual analysis scripts also check input hashes and study design.
-- **all** runs figures and analysis in a temporary working copy. Figures and table exports use archived inputs so they can be run independently. The analysis checks the recomputed results separately. Intermediate logs, regenerated outputs and the distributed reference files have distinct paths.
+The full run combines figures and analysis. See the output directory for run.log, tables, figures and intermediate results. The numerical comparisons allow 1e-7 absolute and 1e-8 relative error. The individual analysis scripts also check input hashes, group splits and experimental design. To inspect the original script layout, run `python reproduce.py prepare --out work`. This restores the paths listed in [shared_inputs.json](shared_inputs.json) in a separate copy.
 
-## Scope
+## Scope of the rerun
 
-The entry point starts at the regional time series, verified stimulus clock and selected intermediate data. No raw MRI volumes, stimulus movies, credentials or display logs are needed. First-stage processing scripts, source links and hashes are included for provenance. Optional raw-data utilities require separately obtained images, transforms, source logs or atlases. Do not run the source download scripts for the offline workflow.
+The workflow starts with regional time series, stimulus timing and selected intermediate results. StudyForrest discovery and test groups are disjoint. The CNeuroMod wedge analysis transfers the fitted models. The ring analysis refits templates within each participant across sessions. Participant codes are dataset-specific and must be read as strings with leading zeros. The dated plans document internal analyses.
 
-StudyForrest discovery and replication participants are disjoint. The transfer cohort is a different dataset. The locked wedge tests, subsequent analyses of the same participants and exploratory comparisons have different evidential roles. The dated plans are project records. No public preregistration is claimed. Participant identifiers are source codes. Read identifiers as strings, with the dataset prefix, to preserve leading zeros and prevent cross-study joins.
-
-## Shared inputs
-
-Each distinct file is stored once. The driver reads shared_inputs.json to restore the paths expected by individual studies in a temporary working copy. To inspect or run individual scripts with their original relative inputs, use `python reproduce.py prepare --out work` and enter the new work directory. See [SOURCES.md](SOURCES.md) for attribution and reuse conditions.
+The offline commands use frozen parameters for the historical single-frame decoder searches. They refit the training-cycle benchmark and the reversal experiments. Image preprocessing and third-party downloads are separate from these commands. See [SOURCES.md](SOURCES.md) for source hashes, eligibility and the optional checks from original inputs. No full MRI volumes, stimulus movies or original event logs are distributed.

@@ -1,0 +1,289 @@
+lag_s,training,coordinate,step,angle_rad
+4,contraction,H1,1,-2.5784202723975875
+4,contraction,H1,2,2.8342221119325246
+4,contraction,H1,3,1.9116829345465942
+4,contraction,H1,4,1.3053303849647597
+4,contraction,H1,5,0.9995520395712069
+4,contraction,H1,6,0.7145451014824811
+4,contraction,H1,7,0.06664973729099342
+4,contraction,H1,8,-0.7104895889611499
+4,contraction,H1,9,-0.9140659733102402
+4,contraction,H1,10,-0.994973540001097
+4,contraction,H1,11,-1.2818608160633957
+4,contraction,H1,12,-1.2818608160633953
+4,contraction,H1,13,-1.2818608160633957
+4,contraction,H1,14,-1.5613265068370945
+4,contraction,H1,15,-1.642234073527952
+4,contraction,H1,16,-1.8680752137428398
+4,contraction,PCA,1,-1.668072063573159
+4,contraction,PCA,2,-2.169410610834014
+4,contraction,PCA,3,-2.6386042551215043
+4,contraction,PCA,4,-3.030571679631566
+4,contraction,PCA,5,2.8631813871694556
+4,contraction,PCA,6,2.5601452229633006
+4,contraction,PCA,7,2.073776378196172
+4,contraction,PCA,8,1.5093166789403687
+4,contraction,PCA,9,1.1509637546062068
+4,contraction,PCA,10,0.8507320357040833
+4,contraction,PCA,11,0.2720535971967876
+4,contraction,PCA,12,0.23811301082199018
+4,contraction,PCA,13,0.004412022708746494
+4,contraction,PCA,14,-0.6106218187626549
+4,contraction,PCA,15,-0.9336494805983065
+4,contraction,PCA,16,-0.9916770612830446
+4,contraction,step (labelled),1,0.0
+4,contraction,step (labelled),2,0.3926990816987242
+4,contraction,step (labelled),3,0.7853981633974482
+4,contraction,step (labelled),4,1.1780972450961724
+4,contraction,step (labelled),5,1.5707963267948966
+4,contraction,step (labelled),6,1.9634954084936207
+4,contraction,step (labelled),7,2.356194490192345
+4,contraction,step (labelled),8,2.748893571891069
+4,contraction,step (labelled),9,3.141592653589793
+4,contraction,step (labelled),10,-2.7488935718910694
+4,contraction,step (labelled),11,-2.3561944901923453
+4,contraction,step (labelled),12,-1.9634954084936214
+4,contraction,step (labelled),13,-1.5707963267948968
+4,contraction,step (labelled),14,-1.1780972450961722
+4,contraction,step (labelled),15,-0.7853981633974486
+4,contraction,step (labelled),16,-0.3926990816987248
+4,expansion,H1,1,3.044819180780725
+4,expansion,H1,2,-1.6026606806559753
+4,expansion,H1,3,-1.6026606806559753
+4,expansion,H1,4,-1.1177633025481541
+4,expansion,H1,5,-1.0272566468384428
+4,expansion,H1,6,-1.0272566468384428
+4,expansion,H1,7,-0.7233725801500439
+4,expansion,H1,8,-0.7233725801500441
+4,expansion,H1,9,-0.39371005687046484
+4,expansion,H1,10,-0.05087624765471446
+4,expansion,H1,11,0.3268827444967792
+4,expansion,H1,12,0.46928155904165547
+4,expansion,H1,13,0.7390334277038311
+4,expansion,H1,14,0.8706850402635886
+4,expansion,H1,15,1.323674446310913
+4,expansion,H1,16,1.4945530237647644
+4,expansion,PCA,1,-1.740412082340644
+4,expansion,PCA,2,-1.0741497684824206
+4,expansion,PCA,3,-0.8319976834171482
+4,expansion,PCA,4,-0.3128079268899355
+4,expansion,PCA,5,0.014809485641798261
+4,expansion,PCA,6,0.22838768172986298
+4,expansion,PCA,7,0.6111636092381727
+4,expansion,PCA,8,0.6955655108723938
+4,expansion,PCA,9,1.3356982896317655
+4,expansion,PCA,10,1.8490926815692148
+4,expansion,PCA,11,2.2494695288239366
+4,expansion,PCA,12,2.589440930113659
+4,expansion,PCA,13,2.9282533878768717
+4,expansion,PCA,14,-2.9946404145665575
+4,expansion,PCA,15,-2.7216234457020647
+4,expansion,PCA,16,-2.337968296555624
+4,expansion,step (labelled),1,0.0
+4,expansion,step (labelled),2,0.3926990816987242
+4,expansion,step (labelled),3,0.7853981633974482
+4,expansion,step (labelled),4,1.1780972450961724
+4,expansion,step (labelled),5,1.5707963267948966
+4,expansion,step (labelled),6,1.9634954084936207
+4,expansion,step (labelled),7,2.356194490192345
+4,expansion,step (labelled),8,2.748893571891069
+4,expansion,step (labelled),9,3.141592653589793
+4,expansion,step (labelled),10,-2.7488935718910694
+4,expansion,step (labelled),11,-2.3561944901923453
+4,expansion,step (labelled),12,-1.9634954084936214
+4,expansion,step (labelled),13,-1.5707963267948968
+4,expansion,step (labelled),14,-1.1780972450961722
+4,expansion,step (labelled),15,-0.7853981633974486
+4,expansion,step (labelled),16,-0.3926990816987248
+6,contraction,H1,1,-2.834222111932524
+6,contraction,H1,2,-1.911682934546595
+6,contraction,H1,3,-1.3053303849647613
+6,contraction,H1,4,-0.9995520395712081
+6,contraction,H1,5,-0.714545101482482
+6,contraction,H1,6,-0.06664973729099428
+6,contraction,H1,7,0.7104895889611493
+6,contraction,H1,8,0.9140659733102394
+6,contraction,H1,9,0.9949735400010966
+6,contraction,H1,10,1.2818608160633953
+6,contraction,H1,11,1.281860816063395
+6,contraction,H1,12,1.2818608160633955
+6,contraction,H1,13,1.5613265068370945
+6,contraction,H1,14,1.6422340735279515
+6,contraction,H1,15,1.8680752137428405
+6,contraction,H1,16,2.5784202723975906
+6,contraction,PCA,1,-2.1435959796540964
+6,contraction,PCA,2,-2.6130742971463365
+6,contraction,PCA,3,-3.0030800299933227
+6,contraction,PCA,4,2.8953654468514958
+6,contraction,PCA,5,2.5935730191269015
+6,contraction,PCA,6,2.1045122631950957
+6,contraction,PCA,7,1.5396999975317467
+6,contraction,PCA,8,1.1822672911582819
+6,contraction,PCA,9,0.8804186502484208
+6,contraction,PCA,10,0.30134417512806866
+6,contraction,PCA,11,0.26499998714103484
+6,contraction,PCA,12,0.023222562356949313
+6,contraction,PCA,13,-0.5860256898930046
+6,contraction,PCA,14,-0.908559125467176
+6,contraction,PCA,15,-0.9665395001967443
+6,contraction,PCA,16,-1.603356361840723
+6,contraction,step (labelled),1,0.0
+6,contraction,step (labelled),2,0.3926990816987242
+6,contraction,step (labelled),3,0.7853981633974482
+6,contraction,step (labelled),4,1.1780972450961724
+6,contraction,step (labelled),5,1.5707963267948966
+6,contraction,step (labelled),6,1.9634954084936207
+6,contraction,step (labelled),7,2.356194490192345
+6,contraction,step (labelled),8,2.748893571891069
+6,contraction,step (labelled),9,3.141592653589793
+6,contraction,step (labelled),10,-2.7488935718910694
+6,contraction,step (labelled),11,-2.3561944901923453
+6,contraction,step (labelled),12,-1.9634954084936214
+6,contraction,step (labelled),13,-1.5707963267948968
+6,contraction,step (labelled),14,-1.1780972450961722
+6,contraction,step (labelled),15,-0.7853981633974486
+6,contraction,step (labelled),16,-0.3926990816987248
+6,expansion,H1,1,1.718031968101789
+6,expansion,H1,2,1.596704432989673
+6,expansion,H1,3,1.1861816027518597
+6,expansion,H1,4,1.0844349004409246
+6,expansion,H1,5,1.0844349004409244
+6,expansion,H1,6,0.8687392223169731
+6,expansion,H1,7,0.7647441922208732
+6,expansion,H1,8,0.37220798426437735
+6,expansion,H1,9,-0.00753345688982014
+6,expansion,H1,10,-0.5946819343396174
+6,expansion,H1,11,-0.5946819343396174
+6,expansion,H1,12,-0.8615282714619094
+6,expansion,H1,13,-1.238277963805367
+6,expansion,H1,14,-1.2382779638053671
+6,expansion,H1,15,-1.4957163755916665
+6,expansion,H1,16,-2.644781303294022
+6,expansion,PCA,1,-2.0443181618751454
+6,expansion,PCA,2,-2.286186171128942
+6,expansion,PCA,3,-2.804197387737521
+6,expansion,PCA,4,-3.1276851929276765
+6,expansion,PCA,5,2.947714358117995
+6,expansion,PCA,6,2.5655021071971533
+6,expansion,PCA,7,2.4843155724964157
+6,expansion,PCA,8,1.8407538912729395
+6,expansion,PCA,9,1.3264609373687284
+6,expansion,PCA,10,0.9333745316808105
+6,expansion,PCA,11,0.5898942456268255
+6,expansion,PCA,12,0.24595036767279682
+6,expansion,PCA,13,-0.11822242793092232
+6,expansion,PCA,14,-0.3941004438453826
+6,expansion,PCA,15,-0.7816051734982208
+6,expansion,PCA,16,-1.3001284774140647
+6,expansion,step (labelled),1,0.0
+6,expansion,step (labelled),2,0.3926990816987242
+6,expansion,step (labelled),3,0.7853981633974482
+6,expansion,step (labelled),4,1.1780972450961724
+6,expansion,step (labelled),5,1.5707963267948966
+6,expansion,step (labelled),6,1.9634954084936207
+6,expansion,step (labelled),7,2.356194490192345
+6,expansion,step (labelled),8,2.748893571891069
+6,expansion,step (labelled),9,3.141592653589793
+6,expansion,step (labelled),10,-2.7488935718910694
+6,expansion,step (labelled),11,-2.3561944901923453
+6,expansion,step (labelled),12,-1.9634954084936214
+6,expansion,step (labelled),13,-1.5707963267948968
+6,expansion,step (labelled),14,-1.1780972450961722
+6,expansion,step (labelled),15,-0.7853981633974486
+6,expansion,step (labelled),16,-0.3926990816987248
+8,contraction,H1,1,1.9116829345465944
+8,contraction,H1,2,1.30533038496476
+8,contraction,H1,3,0.9995520395712072
+8,contraction,H1,4,0.714545101482481
+8,contraction,H1,5,0.06664973729099358
+8,contraction,H1,6,-0.71048958896115
+8,contraction,H1,7,-0.9140659733102402
+8,contraction,H1,8,-0.994973540001097
+8,contraction,H1,9,-1.281860816063396
+8,contraction,H1,10,-1.281860816063396
+8,contraction,H1,11,-1.2818608160633962
+8,contraction,H1,12,-1.5613265068370954
+8,contraction,H1,13,-1.6422340735279526
+8,contraction,H1,14,-1.868075213742841
+8,contraction,H1,15,-2.5784202723975884
+8,contraction,H1,16,2.8342221119325255
+8,contraction,PCA,1,-2.6131668703678357
+8,contraction,PCA,2,-3.002276475611897
+8,contraction,PCA,3,2.895949125081882
+8,contraction,PCA,4,2.5945843966286963
+8,contraction,PCA,5,2.1071575424357802
+8,contraction,PCA,6,1.5408330191576578
+8,contraction,PCA,7,1.1825922784696519
+8,contraction,PCA,8,0.8812374047124514
+8,contraction,PCA,9,0.30238666363452044
+8,contraction,PCA,10,0.2637369655936401
+8,contraction,PCA,11,0.02393166369141253
+8,contraction,PCA,12,-0.5854137462826023
+8,contraction,PCA,13,-0.9082507956117855
+8,contraction,PCA,14,-0.9644114593588329
+8,contraction,PCA,15,-1.6035616413798066
+8,contraction,PCA,16,-2.149270354969765
+8,contraction,step (labelled),1,0.0
+8,contraction,step (labelled),2,0.3926990816987242
+8,contraction,step (labelled),3,0.7853981633974482
+8,contraction,step (labelled),4,1.1780972450961724
+8,contraction,step (labelled),5,1.5707963267948966
+8,contraction,step (labelled),6,1.9634954084936207
+8,contraction,step (labelled),7,2.356194490192345
+8,contraction,step (labelled),8,2.748893571891069
+8,contraction,step (labelled),9,3.141592653589793
+8,contraction,step (labelled),10,-2.7488935718910694
+8,contraction,step (labelled),11,-2.3561944901923453
+8,contraction,step (labelled),12,-1.9634954084936214
+8,contraction,step (labelled),13,-1.5707963267948968
+8,contraction,step (labelled),14,-1.1780972450961722
+8,contraction,step (labelled),15,-0.7853981633974486
+8,contraction,step (labelled),16,-0.3926990816987248
+8,expansion,H1,1,-1.9999290879485974
+8,expansion,H1,2,-1.4362439301771002
+8,expansion,H1,3,-1.3047454262261715
+8,expansion,H1,4,-1.1335915823486704
+8,expansion,H1,5,-0.8381875755852427
+8,expansion,H1,6,-0.8381875755852427
+8,expansion,H1,7,-0.3842558985696695
+8,expansion,H1,8,0.06789895939539888
+8,expansion,H1,9,0.6055176075948073
+8,expansion,H1,10,0.7515043027674337
+8,expansion,H1,11,1.111002895750306
+8,expansion,H1,12,1.481437778630566
+8,expansion,H1,13,1.6274244738031927
+8,expansion,H1,14,2.1322342523104383
+8,expansion,H1,15,2.660943139557219
+8,expansion,H1,16,-2.502822333368677
+8,expansion,PCA,1,-2.2717054852956404
+8,expansion,PCA,2,-2.7902476788938384
+8,expansion,PCA,3,-3.115827424485638
+8,expansion,PCA,4,2.9659584654387383
+8,expansion,PCA,5,2.5924899382844595
+8,expansion,PCA,6,2.5130241326324083
+8,expansion,PCA,7,1.865340268518454
+8,expansion,PCA,8,1.354940007633364
+8,expansion,PCA,9,0.9631577957887822
+8,expansion,PCA,10,0.6197189401769787
+8,expansion,PCA,11,0.27613096672452786
+8,expansion,PCA,12,-0.09317187652316829
+8,expansion,PCA,13,-0.37331869394882133
+8,expansion,PCA,14,-0.7696879962355148
+8,expansion,PCA,15,-1.2818669086359589
+8,expansion,PCA,16,-1.935596972129518
+8,expansion,step (labelled),1,0.0
+8,expansion,step (labelled),2,0.3926990816987242
+8,expansion,step (labelled),3,0.7853981633974482
+8,expansion,step (labelled),4,1.1780972450961724
+8,expansion,step (labelled),5,1.5707963267948966
+8,expansion,step (labelled),6,1.9634954084936207
+8,expansion,step (labelled),7,2.356194490192345
+8,expansion,step (labelled),8,2.748893571891069
+8,expansion,step (labelled),9,3.141592653589793
+8,expansion,step (labelled),10,-2.7488935718910694
+8,expansion,step (labelled),11,-2.3561944901923453
+8,expansion,step (labelled),12,-1.9634954084936214
+8,expansion,step (labelled),13,-1.5707963267948968
+8,expansion,step (labelled),14,-1.1780972450961722
+8,expansion,step (labelled),15,-0.7853981633974486
+8,expansion,step (labelled),16,-0.3926990816987248

@@ -17,12 +17,11 @@ from matplotlib import pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap, to_rgb
 from matplotlib.lines import Line2D
 from matplotlib.patches import Circle, Wedge, Polygon, FancyArrowPatch
-from matplotlib.transforms import Bbox
+
 import numpy as np
 
-
 HERE = Path(__file__).resolve().parent
-W, H = 468, 440  # PDF points. Match the 6.5-inch text block and Figure 4.
+W, H = 468, 440  # PDF points, matching the 6.5-inch text block.
 INK, SLATE, RULE = "#172E3A", "#546973", "#CEDADD"
 BLUE, ORANGE = "#00689A", "#A84C0A"
 TITLE = "Visual response geometry and cross-direction position decoding in StudyForrest"
@@ -131,7 +130,8 @@ def draw(a):
     overlay = np.zeros((*reg.shape,4))
     valid = reg>0
     overlay[valid,:3] = to_rgb("#62AAA2")
-    overlay[valid,3] = .37+.12*(reg[valid]%3)
+    # Other visual parcels carry no scalar value. Use uniform tint and opacity.
+    overlay[valid,3] = .46
     for j,col in zip(a["selected"],[BLUE,ORANGE]):
         overlay[reg==j,:3] = to_rgb(col)
         overlay[reg==j,3] = 1
@@ -157,7 +157,7 @@ def draw(a):
             ax.set_xticks([1,16,32,48,64,80])
     text(217,147,"Frame")
     arrow(282,78,295,78)
-    ax = axes(334,32,99,95,"c-position-averages")
+    ax = axes(334,32,96,95,"c-position-averages")
     cmap = LinearSegmentedColormap.from_list("BOLD",["#24679A","#FCFBF7","#AE521F"])
     ax.pcolormesh(np.arange(17)+.5,np.arange(163)+.5,a["centroids"],cmap=cmap,
                   vmin=-1.5,vmax=1.5,antialiased=False,edgecolors="face",linewidth=.012)
@@ -167,6 +167,8 @@ def draw(a):
     ax.axhline(81.5,color=SLATE,lw=.4)
     for r,col in zip(a["roi_rows"],[BLUE,ORANGE]):
         ax.plot([.17],[r+1],marker=">",ms=4.2,mec="none",color=col,clip_on=False,zorder=5)
+    text(435.5,55.75,"L",7,True,color=SLATE)
+    text(435.5,103.25,"R",7,True,color=SLATE)
     cb = axes(441,33,4,93,"c-bold-colour-scale")
     # Continuous colour keys avoid seams between thin vector strips in PDF viewers.
     cb.imshow(np.linspace(-1.5,1.5,512)[:,None],extent=(0,1,-1.5,1.5),aspect="auto",
@@ -176,17 +178,12 @@ def draw(a):
     cb.tick_params(length=0,pad=2)
     frame(cb)
     text(443,24,"%",7)
-    text(383.5,147,"Wedge position")
+    text(382,147,"Wedge position")
 
-    # One shared transition. No line from the example in c to either analysis.
-    line(5,167,218,167)
-    line(250,167,463,167)
-    coords=[(-4,157),(4,157),(4,165),(10,165),(0,176),(-10,165),(-4,165)]
-    fig.add_artist(Polygon([(.5+x/W,1-y/H) for x,y in coords],closed=True,fc=SLATE,
-                           ec="none",transform=fig.transFigure,gid="shared-transition"))
+    # Group geometry and cross-direction prediction are independent of the single example.
 
     # d. Same clockwise distance scale, orientation and palette as Figure 2a.
-    heading(5,190,"d","Loop persistence in rotating-wedge responses")
+    heading(5,190,"d","Group loop persistence in rotating-wedge responses")
     text(55,210,"CW distances",7.4,True)
     text(195,210,"Vietoris–Rips filtration (CW)",7.4,True)
     text(390,210,"H₁ persistence intervals",7.4,True)
@@ -233,19 +230,11 @@ def draw(a):
             ax.annotate(f"{v:.4f}",(v,y),xytext=(0,6),textcoords="offset points",
                         ha="center",va="bottom",fontsize=7,color=INK)
     text(397,325,"Filtration threshold, $r$")
-    line(5,338,463,338)
 
     # e. Separate fits in opposite sweep directions, with task-specific outputs.
-    top_artists = [*fig.axes, *fig.texts, *fig.artists]
-    heading(5,352,"e","Cross-direction position decoding")
-    line(234,367,234,434)
+    heading(5,352,"e","Cross-direction decoding from discovery templates")
     text(116,374,"Rotating wedge",7.4,True,color=BLUE)
     text(351,374,"Radial ring",7.4,True,color=ORANGE)
-    line(8,374,76,374)
-    line(156,374,226,374)
-    line(242,374,318,374)
-    line(384,374,460,374)
-
     def icon(cx,tag,r=17.5):
         ax=axes(cx-r,401-r,2*r,2*r,tag)
         hidden(ax)
@@ -303,7 +292,7 @@ def draw(a):
     text(382,413,"1",7)
     text(446,413,"16",7)
     text(414,430,"Predicted radius rank",7,True)
-    return fig, top_artists
+    return fig
 
 
 def check_layout(fig):
@@ -345,7 +334,7 @@ def svg_to_pdf(svg,pdf,converter):
 
 def export(out,converter,preview):
     out.mkdir(exist_ok=True,parents=True)
-    fig,top_artists=draw(load_arrays())
+    fig=draw(load_arrays())
     check_layout(fig)
     if preview:
         fig.savefig(out/"preview.png",dpi=200)
@@ -360,15 +349,6 @@ def export(out,converter,preview):
         svg_to_pdf(svg,pdf,converter)
     else:
         fig.savefig(pdf,dpi=DPI,metadata={"CreationDate":None,"ModDate":None,"Title":TITLE})
-    fig.savefig(out/(NAME+"_1200dpi.png"),dpi=DPI)
-    fig.savefig(out/(NAME+"_1200dpi.jpg"),dpi=DPI,pil_kwargs={"quality":98,"subsampling":0})
-    # Keep the original standalone panel export available without other panel content.
-    for item in top_artists:
-        item.set_visible(False)
-    crop=dict(bbox_inches=Bbox.from_bounds(0,0,W/72,(H-340)/72),pad_inches=0,dpi=DPI)
-    fig.savefig(out/"Panel_e.svg",metadata={"Date":None},**crop)
-    fig.savefig(out/"Panel_e.pdf",metadata={"CreationDate":None,"ModDate":None},**crop)
-    fig.savefig(out/"Panel_e.png",**crop)
     plt.close(fig)
 
 

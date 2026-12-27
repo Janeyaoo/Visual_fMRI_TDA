@@ -54,7 +54,7 @@ def run(mode, out):
             call('figures/fig2/plot_combined_geometry.py','--out',dest)
             call('figures/fig3/plot_figure4.py','--out',dest/'position_decoding_vertical_bars.pdf','--values',dest/'bar_values.csv')
             check(dest/'bar_values.csv','figures/fig3/bar_values.csv')
-            for file in ['study_workflow_main2.pdf','phase_geometry_main2_900dpi.jpg','position_decoding_vertical_bars.pdf']:
+            for file in ['study_workflow_main2.pdf','phase_geometry_main2.pdf','position_decoding_vertical_bars.pdf']:
                 if (dest/file).stat().st_size<10000: raise ValueError(file)
         if mode in ['analysis','all']:
             reg=SF/'regional'
@@ -115,22 +115,36 @@ def run(mode, out):
             call(opt/'score_optimized.py','--base',out/'base','--results',out/'optimized')
             for name in ['summary','readout_control','contrasts']:
                 check(out/'optimized'/(name+'.csv'),opt.parent/'results'/(name+'.csv'))
+        if mode in ['supplement','analysis','all']:
+            call(ROOT/'analysis/reproduce.py', '--study', ROOT, '--simulate',
+                 '--bundled-rings', '--out', out/'supplement')
         if mode in ['tables','all','analysis']:
-            call(ROOT/'tables.py',out/'tables')
-            for p in sorted((ROOT/'tables').glob('*.csv')):check(out/'tables'/p.name,p)
+            call(ROOT/'tables.py', out/'tables')
+        if mode in ['tables','all','analysis','supplement']:
+            source = ROOT/'analysis' if mode=='tables' else out/'supplement'
+            call(ROOT/'r6_tables.py', out/'tables', '--results', source)
+            expected = {'Table_2.csv','Table_3.csv'} if mode=='supplement' else {
+                p.name for p in (ROOT/'tables').glob('*.csv')
+            }
+            if {p.name for p in (out/'tables').glob('*.csv')} != expected:
+                raise ValueError('Unexpected set of exported tables')
+            for name in sorted(expected):
+                check(out/'tables'/name, 'tables/'+name)
     print('Completed',mode,out)
 
 if __name__=='__main__':
     if not __debug__: raise SystemExit('Use Python without -O to retain scientific assertions.')
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('mode',choices=['verify','prepare','figures','tables','analysis','all'])
+    parser.add_argument('mode',choices=['verify','prepare','figures','tables','supplement','analysis','all'])
     parser.add_argument('--out',type=Path,default=Path('reproduced'),help='New directory for results')
     args=parser.parse_args()
     verify()
     if args.mode=='prepare':
         args.out.mkdir(parents=True,exist_ok=False)
         prepare(args.out.resolve())
-        for script in ['tables.py','prepare_external.py']:
+        for folder in ['analysis', 'tables']:
+            shutil.copytree(ROOT/folder, args.out/folder, ignore=shutil.ignore_patterns('.*','__pycache__'))
+        for script in ['tables.py','r6_tables.py','prepare_external.py']:
             shutil.copyfile(ROOT/script,args.out/script)
     elif args.mode!='verify':
         run(args.mode,args.out.resolve())

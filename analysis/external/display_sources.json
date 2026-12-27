@@ -1,0 +1,317 @@
+[
+  {
+    "name": "apertures_ring.npz",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retino.stimuli/eaa320e38556ec2dc7358227b1d7bd56bd1822ba/apertures_ring.npz",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/521/40b46-63c8-45a7-a03f-2f2cab0db23f/annex/objects/19/VJ/MD5E-s2684083--440864bc590da046ceaf671e97a8d79a.npz/MD5E-s2684083--440864bc590da046ceaf671e97a8d79a.npz",
+    "bytes": 2684083,
+    "sha256": "195cd2352dea7d27fe18a4f48350b304c3cbe73124abafcd5b29df62776f632a"
+  },
+  {
+    "name": "sub-01_ses-001_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-01/ses-001/func/sub-01_ses-001_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/8K/40/SHA256E-s215555--ebeaac4f76b7584ef1b6cc7ea827d4b773bdbba3400c896bebf0e20537614c78.tsv/SHA256E-s215555--ebeaac4f76b7584ef1b6cc7ea827d4b773bdbba3400c896bebf0e20537614c78.tsv",
+    "bytes": 215555,
+    "sha256": "ebeaac4f76b7584ef1b6cc7ea827d4b773bdbba3400c896bebf0e20537614c78"
+  },
+  {
+    "name": "sub-01_ses-001_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-01/ses-001/func/sub-01_ses-001_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-01/ses-001/func/sub-01_ses-001_task-rings_part-mag_bold.json",
+    "bytes": 22867,
+    "sha256": "50b905bdc185b16948f666d0ddc0a0baee9035ce20c5da1ccdb42383228f9921"
+  },
+  {
+    "name": "sub-01_ses-002_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-01/ses-002/func/sub-01_ses-002_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/Xw/pQ/SHA256E-s218729--a789e1baff4e8c76bf86359d4140a9b0b91b6b3ea2e6fa58b1d806f3fb7e1bae.tsv/SHA256E-s218729--a789e1baff4e8c76bf86359d4140a9b0b91b6b3ea2e6fa58b1d806f3fb7e1bae.tsv",
+    "bytes": 218729,
+    "sha256": "a789e1baff4e8c76bf86359d4140a9b0b91b6b3ea2e6fa58b1d806f3fb7e1bae"
+  },
+  {
+    "name": "sub-01_ses-002_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-01/ses-002/func/sub-01_ses-002_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-01/ses-002/func/sub-01_ses-002_task-rings_part-mag_bold.json",
+    "bytes": 22871,
+    "sha256": "de5538f4a0918fd316c734147fe82f82b913677ab30908b7681d570a5522efaf"
+  },
+  {
+    "name": "sub-01_ses-003_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-01/ses-003/func/sub-01_ses-003_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/Mx/Xz/SHA256E-s226278--3672ec39a15b16abcc163e852239055732fa17cb80407a0de83bb448af0dd00d.tsv/SHA256E-s226278--3672ec39a15b16abcc163e852239055732fa17cb80407a0de83bb448af0dd00d.tsv",
+    "bytes": 226278,
+    "sha256": "3672ec39a15b16abcc163e852239055732fa17cb80407a0de83bb448af0dd00d"
+  },
+  {
+    "name": "sub-01_ses-003_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-01/ses-003/func/sub-01_ses-003_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-01/ses-003/func/sub-01_ses-003_task-rings_part-mag_bold.json",
+    "bytes": 22883,
+    "sha256": "e7e2f5226a04c53287e8d56472fc92101e0c522a548234006afbfef7adc09c40"
+  },
+  {
+    "name": "sub-01_ses-004_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-01/ses-004/func/sub-01_ses-004_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/p9/1q/SHA256E-s212210--f99092a12f778d490d24e0e0c3c0a725d4561a50324b11d07fb79e7c7f7707cb.tsv/SHA256E-s212210--f99092a12f778d490d24e0e0c3c0a725d4561a50324b11d07fb79e7c7f7707cb.tsv",
+    "bytes": 212210,
+    "sha256": "f99092a12f778d490d24e0e0c3c0a725d4561a50324b11d07fb79e7c7f7707cb"
+  },
+  {
+    "name": "sub-01_ses-004_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-01/ses-004/func/sub-01_ses-004_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-01/ses-004/func/sub-01_ses-004_task-rings_part-mag_bold.json",
+    "bytes": 22875,
+    "sha256": "4e08b5fa34312fc7c4412b96f70367b4ae4d07c21954fb3cc77a5a0b38562969"
+  },
+  {
+    "name": "sub-01_ses-005_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-01/ses-005/func/sub-01_ses-005_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/62/7M/SHA256E-s211973--f51ea40b6c4e9d4bbf96ab5e4854db09d4fe5c396cf1381f0da87e4501362f01.tsv/SHA256E-s211973--f51ea40b6c4e9d4bbf96ab5e4854db09d4fe5c396cf1381f0da87e4501362f01.tsv",
+    "bytes": 211973,
+    "sha256": "f51ea40b6c4e9d4bbf96ab5e4854db09d4fe5c396cf1381f0da87e4501362f01"
+  },
+  {
+    "name": "sub-01_ses-005_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-01/ses-005/func/sub-01_ses-005_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-01/ses-005/func/sub-01_ses-005_task-rings_part-mag_bold.json",
+    "bytes": 22894,
+    "sha256": "8231d362c0469027ca6f7b3fd05f8bd09bcbcb159b9890f6819c41a35ac4bf49"
+  },
+  {
+    "name": "sub-01_ses-006_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-01/ses-006/func/sub-01_ses-006_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/62/MM/SHA256E-s212146--cec1132941d99d3c55d8c0ec51cc77e0837b431b59cced7d0889e84ddf0c7e81.tsv/SHA256E-s212146--cec1132941d99d3c55d8c0ec51cc77e0837b431b59cced7d0889e84ddf0c7e81.tsv",
+    "bytes": 212146,
+    "sha256": "cec1132941d99d3c55d8c0ec51cc77e0837b431b59cced7d0889e84ddf0c7e81"
+  },
+  {
+    "name": "sub-01_ses-006_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-01/ses-006/func/sub-01_ses-006_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-01/ses-006/func/sub-01_ses-006_task-rings_part-mag_bold.json",
+    "bytes": 22898,
+    "sha256": "ec15971c886d29a7964e12efd22d0e9c8a9d1722ca7f426f4a5faabc70303c33"
+  },
+  {
+    "name": "sub-02_ses-001_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-02/ses-001/func/sub-02_ses-001_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/2q/qq/SHA256E-s222872--53ae5b6eddd5ced96f740a147943ef41be407c4044d440921e9c9e97374d017c.tsv/SHA256E-s222872--53ae5b6eddd5ced96f740a147943ef41be407c4044d440921e9c9e97374d017c.tsv",
+    "bytes": 222872,
+    "sha256": "53ae5b6eddd5ced96f740a147943ef41be407c4044d440921e9c9e97374d017c"
+  },
+  {
+    "name": "sub-02_ses-001_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-02/ses-001/func/sub-02_ses-001_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-02/ses-001/func/sub-02_ses-001_task-rings_part-mag_bold.json",
+    "bytes": 22880,
+    "sha256": "846d86d698c688e2116c752117c0338874bb3489a7e15819e046007188c569f6"
+  },
+  {
+    "name": "sub-02_ses-002_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-02/ses-002/func/sub-02_ses-002_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/JV/V0/SHA256E-s215349--38cca3132f1ec763535c40c3fbddb051dd995084b45eb6d9862fdd9559948611.tsv/SHA256E-s215349--38cca3132f1ec763535c40c3fbddb051dd995084b45eb6d9862fdd9559948611.tsv",
+    "bytes": 215349,
+    "sha256": "38cca3132f1ec763535c40c3fbddb051dd995084b45eb6d9862fdd9559948611"
+  },
+  {
+    "name": "sub-02_ses-002_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-02/ses-002/func/sub-02_ses-002_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-02/ses-002/func/sub-02_ses-002_task-rings_part-mag_bold.json",
+    "bytes": 22874,
+    "sha256": "ed7415c63560fc48d2f51f081465460af45f42cbfd5cf5b3b285246484bb70d3"
+  },
+  {
+    "name": "sub-02_ses-003_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-02/ses-003/func/sub-02_ses-003_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/m8/XF/SHA256E-s227029--f84d2aafb768ab5a38e3c8bd3898064ada520864d14efbab04e555a9b547ccb3.tsv/SHA256E-s227029--f84d2aafb768ab5a38e3c8bd3898064ada520864d14efbab04e555a9b547ccb3.tsv",
+    "bytes": 227029,
+    "sha256": "f84d2aafb768ab5a38e3c8bd3898064ada520864d14efbab04e555a9b547ccb3"
+  },
+  {
+    "name": "sub-02_ses-003_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-02/ses-003/func/sub-02_ses-003_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-02/ses-003/func/sub-02_ses-003_task-rings_part-mag_bold.json",
+    "bytes": 22869,
+    "sha256": "7dad0ef06c6cb5e08d6142e1f1d9ad279bbbad64ad2ed8015654513ac42ede92"
+  },
+  {
+    "name": "sub-02_ses-004_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-02/ses-004/func/sub-02_ses-004_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/k3/Gp/SHA256E-s226568--e68be14e36407dbe17f4ba43df43c7dd62ade61c9c025ec4b734b8604d3c3c83.tsv/SHA256E-s226568--e68be14e36407dbe17f4ba43df43c7dd62ade61c9c025ec4b734b8604d3c3c83.tsv",
+    "bytes": 226568,
+    "sha256": "e68be14e36407dbe17f4ba43df43c7dd62ade61c9c025ec4b734b8604d3c3c83"
+  },
+  {
+    "name": "sub-02_ses-004_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-02/ses-004/func/sub-02_ses-004_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-02/ses-004/func/sub-02_ses-004_task-rings_part-mag_bold.json",
+    "bytes": 22887,
+    "sha256": "3c482a4362793590a205da3111848bfb5c2491368c72bc9dccff2fd75c92138c"
+  },
+  {
+    "name": "sub-02_ses-005_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-02/ses-005/func/sub-02_ses-005_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/W1/80/SHA256E-s226373--caf6ce2aa26ef62bd9d5bf112a1fd4d8e36dbb7cc55eda4b7a865719361a37d9.tsv/SHA256E-s226373--caf6ce2aa26ef62bd9d5bf112a1fd4d8e36dbb7cc55eda4b7a865719361a37d9.tsv",
+    "bytes": 226373,
+    "sha256": "caf6ce2aa26ef62bd9d5bf112a1fd4d8e36dbb7cc55eda4b7a865719361a37d9"
+  },
+  {
+    "name": "sub-02_ses-005_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-02/ses-005/func/sub-02_ses-005_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-02/ses-005/func/sub-02_ses-005_task-rings_part-mag_bold.json",
+    "bytes": 22873,
+    "sha256": "deb8055ff074905de508bc90c4c780ed49bbdb6edd8307a91b656ec72b3f96de"
+  },
+  {
+    "name": "sub-02_ses-006_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-02/ses-006/func/sub-02_ses-006_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/vx/JZ/SHA256E-s226749--a7265b58a87290e7876134390c37488ba8c1b7c05fd2afebcaa871fe830eadc2.tsv/SHA256E-s226749--a7265b58a87290e7876134390c37488ba8c1b7c05fd2afebcaa871fe830eadc2.tsv",
+    "bytes": 226749,
+    "sha256": "a7265b58a87290e7876134390c37488ba8c1b7c05fd2afebcaa871fe830eadc2"
+  },
+  {
+    "name": "sub-02_ses-006_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-02/ses-006/func/sub-02_ses-006_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-02/ses-006/func/sub-02_ses-006_task-rings_part-mag_bold.json",
+    "bytes": 22878,
+    "sha256": "e843c2b1864aeeeb2d35f17474ed13d8bc6cb7029640d3036a5a7828bca64698"
+  },
+  {
+    "name": "sub-03_ses-002_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-03/ses-002/func/sub-03_ses-002_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/G0/7x/SHA256E-s223053--d17c511dd80339ce9537f646142e257d430d6133f60ddb17f09f66e96103b865.tsv/SHA256E-s223053--d17c511dd80339ce9537f646142e257d430d6133f60ddb17f09f66e96103b865.tsv",
+    "bytes": 223053,
+    "sha256": "d17c511dd80339ce9537f646142e257d430d6133f60ddb17f09f66e96103b865"
+  },
+  {
+    "name": "sub-03_ses-002_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-03/ses-002/func/sub-03_ses-002_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-03/ses-002/func/sub-03_ses-002_task-rings_part-mag_bold.json",
+    "bytes": 22713,
+    "sha256": "2ec4f377899a2c58409988184b4c49a230ffb4af5f5f4554e22f8fface7bb78a"
+  },
+  {
+    "name": "sub-03_ses-003_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-03/ses-003/func/sub-03_ses-003_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/8f/Ww/SHA256E-s226812--43206f6f4115226a138c4c156297c2dfe1cc5022f95e92732132bef0c0bbdb81.tsv/SHA256E-s226812--43206f6f4115226a138c4c156297c2dfe1cc5022f95e92732132bef0c0bbdb81.tsv",
+    "bytes": 226812,
+    "sha256": "43206f6f4115226a138c4c156297c2dfe1cc5022f95e92732132bef0c0bbdb81"
+  },
+  {
+    "name": "sub-03_ses-003_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-03/ses-003/func/sub-03_ses-003_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-03/ses-003/func/sub-03_ses-003_task-rings_part-mag_bold.json",
+    "bytes": 22898,
+    "sha256": "f3ff18356fa4a6c211cd07e75d46b59242251b246241704ceda02675f84007ff"
+  },
+  {
+    "name": "sub-03_ses-004_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-03/ses-004/func/sub-03_ses-004_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/Q9/j1/SHA256E-s226339--3ee214bff590340cca425ed65e7e6aa839207ad90035ce1dde0287ce28f793f8.tsv/SHA256E-s226339--3ee214bff590340cca425ed65e7e6aa839207ad90035ce1dde0287ce28f793f8.tsv",
+    "bytes": 226339,
+    "sha256": "3ee214bff590340cca425ed65e7e6aa839207ad90035ce1dde0287ce28f793f8"
+  },
+  {
+    "name": "sub-03_ses-004_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-03/ses-004/func/sub-03_ses-004_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-03/ses-004/func/sub-03_ses-004_task-rings_part-mag_bold.json",
+    "bytes": 22891,
+    "sha256": "9bc4b92aff9700a5cc986577b8d2a3b99388d3ca11c3e13b148c001fc0046f63"
+  },
+  {
+    "name": "sub-03_ses-005_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-03/ses-005/func/sub-03_ses-005_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/6G/54/SHA256E-s219168--77adaea8cfd7adb5343d0a9354516d3ddcec68b192bf71b60c8b0940fd26c61f.tsv/SHA256E-s219168--77adaea8cfd7adb5343d0a9354516d3ddcec68b192bf71b60c8b0940fd26c61f.tsv",
+    "bytes": 219168,
+    "sha256": "77adaea8cfd7adb5343d0a9354516d3ddcec68b192bf71b60c8b0940fd26c61f"
+  },
+  {
+    "name": "sub-03_ses-005_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-03/ses-005/func/sub-03_ses-005_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-03/ses-005/func/sub-03_ses-005_task-rings_part-mag_bold.json",
+    "bytes": 22707,
+    "sha256": "28fd0c1ce57c8487924d4fee8ad2cee8adf80a2887b357b4fe3dfd87e4fd8071"
+  },
+  {
+    "name": "sub-03_ses-006_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-03/ses-006/func/sub-03_ses-006_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/2j/XM/SHA256E-s219184--c763d0c61502a159d9fb0bba48a3bd02750eff86ac9098bc29adc754708e4e42.tsv/SHA256E-s219184--c763d0c61502a159d9fb0bba48a3bd02750eff86ac9098bc29adc754708e4e42.tsv",
+    "bytes": 219184,
+    "sha256": "c763d0c61502a159d9fb0bba48a3bd02750eff86ac9098bc29adc754708e4e42"
+  },
+  {
+    "name": "sub-03_ses-006_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-03/ses-006/func/sub-03_ses-006_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-03/ses-006/func/sub-03_ses-006_task-rings_part-mag_bold.json",
+    "bytes": 22879,
+    "sha256": "03a51f017d42d0fdcbe228df5301da2eb6f6027b6c548d13ad90caa8571b91e9"
+  },
+  {
+    "name": "sub-05_ses-001_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-05/ses-001/func/sub-05_ses-001_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/Q3/Xk/SHA256E-s226650--7319765cedd9c358fc8b5bcdb6f19f7b3791a5af085d682a93dd0c822ce97074.tsv/SHA256E-s226650--7319765cedd9c358fc8b5bcdb6f19f7b3791a5af085d682a93dd0c822ce97074.tsv",
+    "bytes": 226650,
+    "sha256": "7319765cedd9c358fc8b5bcdb6f19f7b3791a5af085d682a93dd0c822ce97074"
+  },
+  {
+    "name": "sub-05_ses-001_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-05/ses-001/func/sub-05_ses-001_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-05/ses-001/func/sub-05_ses-001_task-rings_part-mag_bold.json",
+    "bytes": 23122,
+    "sha256": "52c5562cefbd6eb4e7beaa699ee64e46fa0018f1507e3884bd1436b621b5064b"
+  },
+  {
+    "name": "sub-05_ses-003_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-05/ses-003/func/sub-05_ses-003_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/00/pq/SHA256E-s226725--5ab758ab848f59fe631c6a25fb43b81ff2c204ee8687da3cc9a1d81e15685945.tsv/SHA256E-s226725--5ab758ab848f59fe631c6a25fb43b81ff2c204ee8687da3cc9a1d81e15685945.tsv",
+    "bytes": 226725,
+    "sha256": "5ab758ab848f59fe631c6a25fb43b81ff2c204ee8687da3cc9a1d81e15685945"
+  },
+  {
+    "name": "sub-05_ses-003_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-05/ses-003/func/sub-05_ses-003_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-05/ses-003/func/sub-05_ses-003_task-rings_part-mag_bold.json",
+    "bytes": 23094,
+    "sha256": "756638d68be159d2d232db66003f13e74c1dd3c2ac55db9379f3dded29a1039a"
+  },
+  {
+    "name": "sub-05_ses-004_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-05/ses-004/func/sub-05_ses-004_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/7q/kM/SHA256E-s226622--b166f56ce7428cfc4f54827372b256dd3ded96950428b3d57a74e6d9c2d34ca9.tsv/SHA256E-s226622--b166f56ce7428cfc4f54827372b256dd3ded96950428b3d57a74e6d9c2d34ca9.tsv",
+    "bytes": 226622,
+    "sha256": "b166f56ce7428cfc4f54827372b256dd3ded96950428b3d57a74e6d9c2d34ca9"
+  },
+  {
+    "name": "sub-05_ses-004_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-05/ses-004/func/sub-05_ses-004_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-05/ses-004/func/sub-05_ses-004_task-rings_part-mag_bold.json",
+    "bytes": 23119,
+    "sha256": "9d62cb1b766de65144d5c6c42ce07befc58e949977a12a57131d01a8a3e817d5"
+  },
+  {
+    "name": "sub-05_ses-005_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-05/ses-005/func/sub-05_ses-005_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/QM/6f/SHA256E-s226461--b0388d0c8abfe626e84addefa18d5bccfb324462aff0d5cc07ed1aeb7ef1d46f.tsv/SHA256E-s226461--b0388d0c8abfe626e84addefa18d5bccfb324462aff0d5cc07ed1aeb7ef1d46f.tsv",
+    "bytes": 226461,
+    "sha256": "b0388d0c8abfe626e84addefa18d5bccfb324462aff0d5cc07ed1aeb7ef1d46f"
+  },
+  {
+    "name": "sub-05_ses-005_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-05/ses-005/func/sub-05_ses-005_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-05/ses-005/func/sub-05_ses-005_task-rings_part-mag_bold.json",
+    "bytes": 23099,
+    "sha256": "2eef00ad3e6e67888d2023fc466a332664cb43bdeace9a6cc5dd4a1e4fccfa0d"
+  },
+  {
+    "name": "sub-05_ses-006_task-rings_events.tsv",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-05/ses-006/func/sub-05_ses-006_task-rings_events.tsv",
+    "url": "https://sftp.conp.ca/users/cneuromod/ria-conp/df9/6e39c-55e0-4862-a5c4-66145afcff6a/annex/objects/0x/5x/SHA256E-s219003--9cd806041a114171581eb716adb6d828306808ae9cd27513c2e8d11924c49321.tsv/SHA256E-s219003--9cd806041a114171581eb716adb6d828306808ae9cd27513c2e8d11924c49321.tsv",
+    "bytes": 219003,
+    "sha256": "9cd806041a114171581eb716adb6d828306808ae9cd27513c2e8d11924c49321"
+  },
+  {
+    "name": "sub-05_ses-006_task-rings_part-mag_bold.json",
+    "source": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-05/ses-006/func/sub-05_ses-006_task-rings_part-mag_bold.json",
+    "url": "https://raw.githubusercontent.com/courtois-neuromod/retinotopy/960dc54c889811acbbaa23191bf2a33692434bf2/sub-05/ses-006/func/sub-05_ses-006_task-rings_part-mag_bold.json",
+    "bytes": 23112,
+    "sha256": "7caa1ddc39b5bc8c6014ff1331f016979c0d3688509faa3e2ac61f0fa6f08bcb"
+  }
+]

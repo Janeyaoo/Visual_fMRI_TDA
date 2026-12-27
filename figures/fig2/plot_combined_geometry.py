@@ -2,7 +2,7 @@
 
 All panels are drawn from traceable archival numbers in data/.
 Usage: python plot_combined_geometry.py [--data DATA_DIR] [--out OUTPUT_DIR]
-Dependencies: NumPy, Matplotlib and Pillow. Exports the 900 dpi JPEG used by main2.tex.
+Dependencies: NumPy, Matplotlib and Pillow. Exports the R6 PDF and a 900 dpi JPEG.
 """
 from argparse import ArgumentParser
 from collections import defaultdict
@@ -14,12 +14,10 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.lines import Line2D
-from matplotlib.patches import Patch
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-WIDTH, HEIGHT = 165.1, 206.5
+WIDTH, HEIGHT = 165.1, 179.5
 INK, SLATE, PALE = "#172E3A", "#627781", "#CED7DA"
 WEDGE, RING, LINKS = "#00689A", "#A84C0A", "#9AAAB0"
 RING_TASKS = {"Expansion": "retmapexp", "Contraction": "retmapcon"}
@@ -121,7 +119,7 @@ def label(fig, x, y, letter, title):
 
 
 def apply_figure_style():
-    # Match the Figure 2 palette and type while keeping one runnable script.
+    # Keep original fonts and type sizes, including axis labels.
     plt.rcParams.update({
         "font.family": "DejaVu Sans", "font.size": 7.3, "axes.labelsize": 7.4,
         "xtick.labelsize": 7, "ytick.labelsize": 7, "xtick.direction": "out",
@@ -136,11 +134,11 @@ def apply_figure_style():
 
 def heatmap(fig, matrix, name, letter, col, axis_name):
     x = (12.0, 51.2, 90.4, 129.6)[col]
-    label(fig, x, 14.8, letter, name)
-    ax = axes_mm(fig, x, 19.0, 27.2, 27.2)
+    label(fig, x, 10.9, letter, name)
+    ax = axes_mm(fig, x, 13.8, 27.2, 27.2)
     edges = np.arange(.5, 17, 1)
     image = ax.pcolormesh(edges, edges, matrix, cmap="viridis", vmin=0, vmax=1.05,
-                          shading="flat", edgecolors="face", linewidth=.21, antialiased=False)
+                          shading="flat", edgecolors="none", linewidth=0, antialiased=False, rasterized=True)
     ax.set(aspect="equal", xlim=(.5, 16.5), ylim=(.5, 16.5),
            xticks=[1, 4, 8, 12, 16], yticks=[1, 4, 8, 12, 16])
     ax.tick_params(pad=1.2)
@@ -154,10 +152,8 @@ def heatmap(fig, matrix, name, letter, col, axis_name):
 def draw_heatmaps(fig, distances):
     groups = ((12, 78.4, "Rotating wedge"), (90.4, 156.8, "Radial ring"))
     for left, right, name in groups:
-        fig.text((left+right)/(2*WIDTH), 1-5.0/HEIGHT, name, fontsize=7.2,
+        fig.text((left+right)/(2*WIDTH), 1-4.0/HEIGHT, name, fontsize=7.2,
                  color=SLATE, weight="bold", ha="center")
-        fig.add_artist(Line2D([left/WIDTH, right/WIDTH], [1-7.4/HEIGHT]*2,
-                              transform=fig.transFigure, lw=.55, color=PALE))
     image = None
     for col, (key, name, letter, axis) in enumerate([
         ("CW", "Clockwise", "a", "Phase bin"),
@@ -166,29 +162,25 @@ def draw_heatmaps(fig, distances):
         ("Contraction", "Contracting", "d", "Sweep bin"),
     ]):
         image = heatmap(fig, distances[key], name, letter, col, axis)
-    bar = fig.colorbar(image, cax=axes_mm(fig, 55.5, 54.6, 44, 2.05),
+    bar = fig.colorbar(image, cax=axes_mm(fig, 55.5, 47.8, 44, 2.05),
                        orientation="horizontal", ticks=[0, .5, 1])
     bar.ax.tick_params(length=2, pad=1.1, labelsize=6.7)
     bar.solids.set_rasterized(False)
     bar.solids.set_edgecolor("face")
     bar.outline.set_linewidth(.4)
-    fig.text(104/WIDTH, 1-56.1/HEIGHT, "Scaled distance", color=SLATE, va="center", fontsize=7.0)
+    fig.text(104/WIDTH, 1-48.9/HEIGHT, "Scaled distance", color=SLATE, va="center", fontsize=7.0)
 
 
 def null_panel(fig, data, title, letter, col, top, limits, ticks, axis_name, color,
                statistic_symbol="L", probability_symbol="p"):
     label(fig, (8, 89)[col], top, letter, title)
     x = (23.5, 104.5)[col]
-    axes_top, axes_height = top + 6.7, 25
+    axes_top, axes_height = top + 3.9, 21.5
     ax = axes_mm(fig, x, axes_top, 38.7, axes_height)
     bounds = (-.49, 1.49)
     bins = np.linspace(*limits, 55)
     centers = (bins[:-1] + bins[1:])/2
     annotation_x = x + 42.1
-    divider_x = (x + 40.4) / WIDTH
-    fig.add_artist(Line2D([divider_x]*2,
-                          [1-(top+10.4)/HEIGHT, 1-(top+29.0)/HEIGHT],
-                          transform=fig.transFigure, lw=.5, color=PALE))
     for y, (condition, sample, probability) in zip((1, 0), data):
         null = sample[1:]
         counts, _ = np.histogram(null, bins=bins)
@@ -217,8 +209,8 @@ def null_panel(fig, data, title, letter, col, top, limits, ticks, axis_name, col
 def paired_panel(fig, values, title, letter, panel, labels, ylabel, ylim, yticks,
                  p_label=None, reference=None, radial=False):
     x = (13.2, 66.9, 120.6)[panel]
-    label(fig, x-5, 159.8, letter, title)
-    ax = axes_mm(fig, x, 166.7, 37.1, 29.4)
+    label(fig, x-5, 138.7, letter, title)
+    ax = axes_mm(fig, x, 142.4, 37.1, 30.0)
     if reference is not None:
         style = (0, (3, 2)) if radial else (0, (1, 2))
         ax.axhline(reference, ls=style, lw=.8, c=SLATE, zorder=0)
@@ -226,7 +218,7 @@ def paired_panel(fig, values, title, letter, panel, labels, ylabel, ylim, yticks
             ax.annotate("Fixed midpoint", (.5, reference), xytext=(0, 1.5),
                         textcoords="offset points", ha="center", fontsize=6.2, color=SLATE)
     colors = (RING, RING) if radial else (WEDGE, RING)
-    markers = ("s", "D") if radial else ("o", "s")
+    markers = ("s", "s") if radial else ("o", "s")
     offsets = np.linspace(-.048, .048, len(values))
     for delta, pair in zip(offsets, values):
         ax.plot([delta, 1+delta], pair, color=LINKS, lw=.58, zorder=1)
@@ -234,8 +226,10 @@ def paired_panel(fig, values, title, letter, panel, labels, ylabel, ylim, yticks
         ax.scatter(side+offsets, values[:, side], s=13, c=color, marker=marker,
                    edgecolor="white", lw=.4, zorder=3)
         median = np.median(values[:, side])
-        ax.hlines(median, side-.13, side+.13, color=color, lw=1.55, zorder=4)
-    ax.set(xlim=(-.25, 1.25), ylim=ylim, yticks=yticks, xticks=[0, 1], xticklabels=labels,
+        # Place each median outside the dots, on the same vertical scale.
+        left,right = (-.246,-.104) if side==0 else (1.104,1.246)
+        ax.hlines(median, left, right, color=color, lw=1.55, zorder=4)
+    ax.set(xlim=(-.29, 1.29), ylim=ylim, yticks=yticks, xticks=[0, 1], xticklabels=labels,
            ylabel=ylabel)
     ax.tick_params(axis="x", length=0, pad=3)
     if p_label:
@@ -256,16 +250,16 @@ def make_figure(data, output):
 
     ring_names = ["Expansion", "Contraction"]
     null_panel(fig, raw_rows(h1, ["CW", "CCW"]), "Longest persistent loop (Wedge)",
-               "e", 0, 68.2, (0, .35), [0, .1, .2, .3], r"Longest $H_1$ lifetime", WEDGE)
+               "e", 0, 60.9, (0, .35), [0, .1, .2, .3], r"Longest $H_1$ lifetime", WEDGE)
     null_panel(fig, raw_rows(h1, ring_names), "Longest persistent loop (Ring)",
-               "f", 1, 68.2, (0, .35), [0, .1, .2, .3], r"Longest $H_1$ lifetime", RING)
+               "f", 1, 60.9, (0, .35), [0, .1, .2, .3], r"Longest $H_1$ lifetime", RING)
     limit = (.28, 1)
     ticks = [.3, .5, .7, .9]
     null_panel(fig, raw_rows(angles, ["CW", "CCW"]), "Angular-distance agreement",
-               "g", 0, 112.7, limit, ticks, r"Spearman $\rho$", WEDGE, statistic_symbol=r"\rho")
+               "g", 0, 99.8, limit, ticks, r"Spearman $\rho$", WEDGE, statistic_symbol=r"\rho")
     radial_rows = [(name, series[radii, name], float(radial[name]["p_holm_two_directions"]))
                    for name in ring_names]
-    null_panel(fig, radial_rows, "Radial-distance agreement", "h", 1, 112.7, limit,
+    null_panel(fig, radial_rows, "Radial-distance agreement", "h", 1, 99.8, limit,
                ticks, r"Spearman $\rho$", RING, statistic_symbol=r"\rho",
                probability_symbol=r"p_{\mathrm{Holm}}")
 
@@ -274,17 +268,10 @@ def make_figure(data, output):
     paired_panel(fig, persistence, "Paired loop persistence", "i", 0, ["Wedge", "Ring"],
                  r"$H_1$ lifetime", (0, .40), [0, .1, .2, .3], p_label=f"$p$ = {hlife:.2f}")
     paired_panel(fig, endpoint, "Endpoint separation", "j", 1, ["Wedge", "Ring"],
-                 "Endpoint index", (-.16, .41), [-.1, 0, .1, .2, .3],
+                 r"Endpoint index $E$", (-.16, .41), [-.1, 0, .1, .2, .3],
                  p_label=f"$p$ = {ep:.5f}", reference=0)
     paired_panel(fig, mae, "Radial decoding", "k", 2, ["Contraction", "Expansion"],
-                 "MAE (radius steps)", (0, 4.55), [0, 1, 2, 3, 4], reference=4, radial=True)
-
-    fig.legend(handles=[
-        Patch(facecolor=PALE, edgecolor="none", label="999 cycle shifts"),
-        Line2D([], [], color=SLATE, marker="D", ls="none", markersize=3.6, label="Observed statistic"),
-        Line2D([], [], color=SLATE, lw=.64, label="Same participant"),
-    ], loc="lower center", bbox_to_anchor=(.5, .013), ncol=3, fontsize=7.1,
-               handlelength=1.7, columnspacing=1.6, borderaxespad=0)
+                 "MAE (radius ranks)", (0, 4.55), [0, 1, 2, 3, 4], reference=4, radial=True)
 
     fig.canvas.draw()
     renderer = fig.canvas.get_renderer()
@@ -293,6 +280,8 @@ def make_figure(data, output):
             bbox = element.get_window_extent(renderer)
             assert fig.bbox.contains(bbox.x0, bbox.y0) and fig.bbox.contains(bbox.x1, bbox.y1), element.get_text()
     output.mkdir(parents=True, exist_ok=True)
+    fig.savefig(output / "phase_geometry_main2.pdf", facecolor="white", dpi=1200,
+                metadata={"CreationDate":None, "ModDate":None})
     fig.savefig(output / "phase_geometry_main2_900dpi.jpg", dpi=900, facecolor="white",
                 pil_kwargs={"quality": 100, "subsampling": 0, "optimize": True})
     plt.close(fig)

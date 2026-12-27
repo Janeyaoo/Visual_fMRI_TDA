@@ -1,16 +1,17 @@
-# 视觉 fMRI 与持续同调研究复现包
+# 人类视觉 fMRI 响应中持久环所含的空间信息
 
-本包包含正文与附录所用的脑区时间序列、统计结果、模型、分析和绘图代码。数据来源与使用条件见 [SOURCES.md](SOURCES.md)。
+本文对应 R6 稿件 *Spatial Information in Persistent Loops of Human Visual fMRI Responses*。仓库包含 3 幅图、3 张正文表和 8 张附录表使用的分析代码、脑区时间序列和派生结果。
 
-## 查看结果
+## 查看论文结果
 
-- [九张表的 CSV](tables/) 按正文 Table 1、附录 A.1–A.4 和 B.1–B.4 编号。每行保留模型、队列、旋转方向或参与者等信息。打开 CSV 时把受试者编号作为文本读取。
-- [三张论文原图](figures/reference/) 可直接打开。figures/fig1、fig2、fig3 各自包含绘图代码和输入。图 3 的脚本沿用早期名称 plot_figure4.py。
-- [结果索引](RESULTS.md) 逐项列出图表、结果段落和相关源文件。[验证记录](VALIDATION.md) 说明实测范围与限制。
+- [全部 11 张表格](tables/) 和 [3 张论文原图](figures/reference/) 可直接打开。[结果索引](RESULTS.md) 按论文章节列出输入与计算脚本。
+- [表 2](tables/Table_2.csv) 对应 StudyForrest 的 10 名留出参与者。[表 3](tables/Table_3.csv) 对应 CNeuroMod 的 4 名参与者，涵盖 22 场圆环扫描。两表都列出 4、6、8 秒的延迟条件。半径优势等于等时间弧距减等半径弧距，正值表示同半径的匹配更近。
+- [补充分析](analysis/) 包括端点检验、配对解码差异、血流动力学模拟、反向扫描匹配、1,999 次角度重排和跨场次验证。
+- [复核记录](VALIDATION.md) 和 [数据来源与使用条件](SOURCES.md) 说明复现范围。两套数据中相同的参与者编号代表不同的人。读取编号时请保留前导零。
 
 ## 本地复现
 
-解压后在文件夹内打开终端。以下为 macOS 或 Linux 命令。仅做文件校验时，执行第三行即可。
+使用 Python 3.11，在仓库根目录运行以下命令。校验无需第三方库，安装依赖后可离线运行。每次使用新的输出目录。
 
 ```sh
 python3.11 -m venv .venv
@@ -20,21 +21,24 @@ python -m pip install -r requirements.txt
 python reproduce.py all --out reproduced
 ```
 
-只需要表格时把 all 换成 tables，只重画三张图用 figures，只复算数值和表格用 analysis。每次指定新的输出目录，避免覆盖已有结果。安装完依赖后，主流程可离线运行。
+| 命令 | 用途 |
+| --- | --- |
+| `python reproduce.py tables --out table_check` | 从归档数据重新导出并核对 11 张表 |
+| `python reproduce.py supplement --out ring_check` | 重跑新增分析和模拟，用新结果计算表 2、3 |
+| `python reproduce.py figures --out figure_check` | 绘制三幅图并核对数据，详见[图形环境](figures/README.md) |
+| `python reproduce.py analysis --out analysis_check` | 数值分析、补充实验和全部表格 |
 
-## 读懂目录
+## 数据目录和复现范围
 
 | 目录 | 内容 |
-|---|---|
-| visual/replication15 | StudyForrest 的 30 次楔形扫描、发现组与留出组、位置解码、调优模型和混合模型 |
-| visual/cneuromod_retinotopy_external | CNeuroMod 的 22 次外部验证扫描、刺激时钟与跨研究预测 |
-| rings | 30 次圆环扫描、楔形与圆环几何比较、半径解码 |
-| radial_distance、ring_phase | 径向距离相关性、反转方向后半径与时间的比较 |
-| followup | 隐藏角度的模板和单次扫描检验、三近邻预测校准 |
+| --- | --- |
+| visual/replication15 | StudyForrest 的 30 场楔形扫描、发现组与留出组、解码和模型组合 |
+| visual/cneuromod_retinotopy_external | CNeuroMod 的 22 场楔形扫描、刺激时钟和跨研究迁移 |
+| rings、radial_distance、ring_phase | StudyForrest 的 30 场圆环扫描、几何比较、半径解码和跨方向分析 |
+| followup | 隐藏角度后的相位检验和三近邻校准 |
 | cycles | 2、3、5 圈训练下的六模型比较和同阶傅里叶对照 |
+| analysis/study、analysis/checks | 延迟敏感性、反转、锁定解码比较、角度重排和统计量 |
+| analysis/hrf | 血流动力学模拟、核函数、质心、重复试验和指标校验 |
+| analysis/external | CNeuroMod 的 22 场圆环扫描、刺激时间、跨场次拟合及分人结果 |
 
-同一编号在两套数据中代表不同的人。StudyForrest 的主要准确率按帧计算，CNeuroMod 先算每个人的平衡准确率再取平均。附录 B.4 中图不连通的扫描保留空值，不能当作零分。
-
-## 共享输入
-
-相同内容只保存一次。复现入口按 shared_inputs.json 在临时目录中还原各分析所需的输入。若要单独运行某个脚本，可先执行 `python reproduce.py prepare --out work`，再进入 work 目录。样本划分、检验方案和历史模型校验值均保留。
+主流程从脑区信号和已核验的中间结果开始。单帧解码器沿用历史锁定参数，训练圈数基准会重新拟合。CNeuroMod 的楔形实验采用迁移模型，圆环实验逐人重新拟合。原始影像预处理、历史模型搜索和受第三方条款约束的刺激材料不在离线流程内。

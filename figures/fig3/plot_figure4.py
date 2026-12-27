@@ -1,4 +1,4 @@
-"""Rebuild Figure 4 from participant-level counts and scores (NumPy and Matplotlib)."""
+"""Rebuild Figure 3 from participant-level counts and scores (NumPy and Matplotlib)."""
 
 import argparse
 import csv

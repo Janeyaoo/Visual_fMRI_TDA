@@ -1,0 +1,7 @@
+measure,participant,sessions,unit,lag_4s,lag_6s,lag_8s
+radius_advantage,01,6,degrees,54.3820161974,34.6947877233,-11.9313480472
+radius_advantage,02,6,degrees,46.9636846999,50.2352361549,14.3730625634
+radius_advantage,03,5,degrees,55.9026026857,57.5698914127,12.342966361
+radius_advantage,05,5,degrees,48.5979263871,44.0519157495,11.237605866
+participant_mean,,,degrees,51.4615574925,46.6379577601,6.5055716858
+eligible_frames,,,frames,3317,3343,3344

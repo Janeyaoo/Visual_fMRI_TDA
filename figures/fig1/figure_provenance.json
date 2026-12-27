@@ -39,6 +39,6 @@
   ],
   "raster_dpi": 1200,
   "figure_basename": "study_workflow_main2",
-  "appearance": "DejaVu Sans, 11 pt bold panel letters, 8.7 pt bold headings, 7.4 pt axes, 7 pt ticks. A single central arrow introduces analyses d and e.",
+  "appearance": "Blue and orange identify the selected parcels. All other visual parcels use the same teal opacity. The line in panel c separates left and right hemispheres. The group matrix does not train the decoder.",
   "filtration": "Full scaled distances determine the filtration. The horizontal axis gives dimensionless r and the vertical axis identifies the rotation direction. Filled and open circles denote birth and death. Labels use four decimal places. CW distances use the same 0 to 1.05 range and orientation as Figure 2a."
 }
